@@ -25,9 +25,9 @@ function ValueMark({ kind }) {
 }
 
 const values = [
-  { label: 'CLEAN', second: 'ENERGY', kind: 'leaf' },
-  { label: 'RELIABLE', second: 'SOLUTIONS', kind: 'layers' },
-  { label: 'LASTING', second: 'IMPACT', kind: 'people' },
+  { label: 'POWER', second: 'ENERGY', kind: 'leaf' },
+  { label: 'DESIGN', second: 'SUPERVISION', kind: 'layers' },
+  { label: 'MULTI', second: 'DISCIPLINARY', kind: 'people' },
 ]
 
 /**
@@ -91,12 +91,12 @@ export default function About() {
     <section className="about-cinematic" id="about" aria-labelledby="about-heading" ref={sectionRef}>
       <div className="about-cinematic__scene" aria-hidden="true">
         <picture>
-          <source media="(max-width: 700px)" srcSet="/media/about-solar-landscape-mobile.webp" />
+          <source media="(max-width: 700px)" srcSet="/media/kel-engineering-plans.webp" />
           <img
-            src="/media/about-solar-landscape-wide.webp"
+            src="/media/kel-engineering-plans.webp"
             alt=""
-            width="2048"
-            height="1152"
+            width="545"
+            height="271"
             loading="lazy"
             decoding="async"
           />
@@ -107,7 +107,7 @@ export default function About() {
       <div className="about-cinematic__content">
         <div className="about-cinematic__top about-cinematic__enter" style={{ '--about-delay': '70ms' }}>
           <span className="about-cinematic__label">KNASH ENGINEERS LIMITED <span aria-hidden="true">/</span> ABOUT US</span>
-          <span className="about-cinematic__top-right"><span className="about-cinematic__top-rule" aria-hidden="true" /> A DIFFERENT PERSPECTIVE ON POWER</span>
+          <span className="about-cinematic__top-right"><span className="about-cinematic__top-rule" aria-hidden="true" /> ENGINEERING IN BANGLADESH SINCE 1983</span>
         </div>
 
         <div className="about-cinematic__body">
@@ -120,11 +120,9 @@ export default function About() {
 
           <div className="about-cinematic__story" id="about-story">
             <span className="about-cinematic__eyebrow about-cinematic__enter" style={{ '--about-delay': '310ms' }}>ABOUT KNASH ENGINEERS LIMITED</span>
-            <h3 className="about-cinematic__enter" style={{ '--about-delay': '370ms' }}>Nice to meet <em>you!</em></h3>
+            <h3 className="about-cinematic__enter" style={{ '--about-delay': '370ms' }}>From concept <em>to commissioning.</em></h3>
             <p className="about-cinematic__enter" style={{ '--about-delay': '465ms' }}>
-              Knash Engineers Limited brings a thoughtful approach to solar energy for homes, businesses, and open spaces.
-              We believe practical design and a long-term perspective can make the transition to
-              cleaner energy clearer, more accessible, and more rewarding.
+              Established in Dhaka in 1983, KEL provides construction-engineering services from conceptualisation to detailed planning, design and supervision. Its multidisciplinary team works in power, energy, civil and architectural engineering, informed by local regulations and site conditions.
             </p>
             <div className="about-cinematic__values about-cinematic__enter" style={{ '--about-delay': '560ms' }} aria-label="Our focus">
               {values.map(({ label, second, kind }) => (

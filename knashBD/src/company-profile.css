@@ -1,0 +1,10 @@
+/* Official KEL company profile integration. Maintain premium typography and reveal choreography. */
+.hero-heading { font-size: clamp(54px, 7.1vw, 125px); letter-spacing: -.079em; }
+.principle h3 { font-variant-numeric: lining-nums tabular-nums; }
+.kel-footer-contact { display:grid;gap:8px;max-width:330px;margin-top:19px;font-size:12px;line-height:1.65;font-style:normal;color:#bfd0c0; }
+.kel-footer-contact a { color:#e7f1e5;overflow-wrap:anywhere;text-underline-offset:4px; }
+.kel-footer-contact a:hover { text-decoration:underline; }
+.about-cinematic__scene img { filter:brightness(.66) saturate(.84) blur(2px); }
+.projects-pane-image, .proof-picture-img { image-rendering:auto; }
+@media (max-width:760px) {.hero-heading{font-size:clamp(42px,8.6vw,76px)}}
+@media (max-width:520px) {.hero-heading{font-size:clamp(33px,8.4vw,55px)}}

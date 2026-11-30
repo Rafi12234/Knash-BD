@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react'
 import useReveal from './useReveal'
 
-const configuredEmail = (import.meta.env.VITE_CONTACT_EMAIL || '').trim()
+const configuredEmail = (import.meta.env.VITE_CONTACT_EMAIL || 'knashepc@gmail.com').trim()
 const contactEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(configuredEmail) ? configuredEmail : ''
 
 const projectTypes = [
@@ -97,9 +97,9 @@ export default function Consultation() {
       <div className="consult-layout">
         <div className="consult-story" data-reveal>
           <p className="consult-eyebrow"><span className="consult-eyebrow-line" /> A CONSIDERED FIRST STEP</p>
-          <h2 id="consult-title">Good things<br />begin with<br /><em>sunlight.</em></h2>
+          <h2 id="consult-title">From concept<br />to <em>commissioning.</em></h2>
           <div className="consult-story-bottom">
-            <p>Tell us about your space, and let's explore what solar could look like there.</p>
+            <p>Tell us about your project. KEL provides engineering, EPC, supply and solar services across Bangladesh.</p>
             <div className="consult-orbit" aria-hidden="true">
               <span className="consult-orbit-center" />
               <span className="consult-orbit-ring consult-orbit-ring--one" />
@@ -110,7 +110,7 @@ export default function Consultation() {
               <span className="consult-orbit-tick consult-orbit-tick--d" />
             </div>
           </div>
-          <div className="consult-story-foot"><span>KNASH ENGINEERS LIMITED / BANGLADESH</span><span>FUTURE / IN PROGRESS</span></div>
+          <div className="consult-story-foot"><span>KNASH ENGINEERS LIMITED / BANGLADESH</span><span>DHANMONDI OFFICE / DHAKA</span></div>
         </div>
 
         <div className="consult-form-side" data-reveal>
@@ -119,7 +119,7 @@ export default function Consultation() {
             <span aria-hidden="true">↗</span>
           </div>
           <h3>Let's talk about<br /><em>your project.</em></h3>
-          <p className="consult-form-lead">A few details are enough to start. No technical knowledge required.</p>
+          <p className="consult-form-lead">Describe a rooftop, ground-mount, EPC or other engineering assignment. Your email application will prepare a message to KEL.</p>
 
           <form className="consult-form" onSubmit={prepare}>
             <fieldset className="consult-project-types">

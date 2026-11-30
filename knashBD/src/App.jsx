@@ -6,6 +6,7 @@ import Solutions from './components/Solutions'
 import Benefits from './components/Benefits'
 import Process from './components/Process'
 import Projects from './components/Projects'
+import CompanyRecord from './components/CompanyRecord'
 import SocialProof from './components/SocialProof'
 import Consultation from './components/Consultation'
 import Footer from './components/Footer'
@@ -21,6 +22,8 @@ import './how-work-premium.css'
 import './social-proof.css'
 import './contact-footer.css'
 import './kel-branding.css'
+import './company-profile.css'
+import './company-record.css'
 
 function App() {
   return (
@@ -35,6 +38,7 @@ function App() {
         <Benefits />
         <Process />
         <Projects />
+        <CompanyRecord />
         <SocialProof />
         <Consultation />
       </main>

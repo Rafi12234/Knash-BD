@@ -1,6 +1,6 @@
 # Knash Engineers Limited — Editorial Solar Landing Page
 
-React 19 + Vite. A typography-led solar company prototype built section by section, with responsive design, cinematic visual storytelling, reduced-motion handling, and no paid component library.
+React 19 + Vite. A typography-led solar company site built section by section, with responsive design, cinematic visual storytelling, reduced-motion handling, and no paid component library.
 
 ## Run locally
 
@@ -21,7 +21,7 @@ Production checks: `npm run lint` and `npm run build`.
 5. Why Go Solar
 6. How We Work — installation process
 7. Featured Projects
-8. Stories & perspectives and prototype brand showcase
+8. Stories & perspectives and site brand showcase
 9. Get a Solar Consultation — quotation enquiry draft
 10. Footer with navigation and back-to-top link
 
@@ -48,6 +48,10 @@ The supplied ambient clip is a placeholder. For your final fictional solar-assem
 
 ## Imagery, brands, testimonials
 
-Some images are generated concepts, not evidence of completed Knash Engineers Limited installations. The project portfolio and stories are intentionally labeled as conceptual studies. Prototype logo references, if present, do **not** establish customer relationships or endorsements.
+Some images are generated concepts, not evidence of completed Knash Engineers Limited installations. The project portfolio and stories are intentionally labeled as conceptual studies. Website logo references, if present, do **not** establish customer relationships or endorsements.
 
 Replace all promotional brand marks, project claims, company facts and testimonials with verified, approved materials before publishing. Verified client testimonials and marks can be configured in `src/data/socialProof.js`.
+
+
+## Company profile content (November 2026)
+Company details, contacts, company history, institution names and selected assignment scopes are based on the client-supplied six-page KNASH_Company_Profile.pdf. Capacities in feasibility studies must never be treated as installed capacities. Solar photographs supplied in the PDF are low resolution and should be replaced by original high-resolution photography when available. The original ambient hero video remains an illustrative visualisation and should not be represented as a completed KEL installation. The contact form opens a mail composer to knashepc@gmail.com by default; it does not send from the website automatically.

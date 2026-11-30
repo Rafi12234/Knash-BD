@@ -2,27 +2,9 @@ import { useState } from 'react'
 import useReveal from './useReveal'
 
 const reasons = [
-  {
-    id: 'control', number: '01', title: 'More control.',
-    copy: 'Generating electricity where it is used can reduce dependence on power purchased from the grid.',
-    note: 'ENERGY / CHOICE',
-    image: '/media/solar-benefit-control.webp',
-    imageDescription: 'Solar modules catching late-day light above a leafy residential neighborhood',
-  },
-  {
-    id: 'value', number: '02', title: 'A longer view.',
-    copy: 'A thoughtfully designed system can offset electricity use over time, depending on site conditions and actual performance.',
-    note: 'VALUE / TIME',
-    image: '/media/solar-benefit-value.webp',
-    imageDescription: 'Expansive commercial rooftop solar installation seen from above',
-  },
-  {
-    id: 'environment', number: '03', title: 'Less impact.',
-    copy: 'Solar produces electricity without fuel combustion at the point of generation.',
-    note: 'ENERGY / ENVIRONMENT',
-    image: '/media/solar-benefit-environment.webp',
-    imageDescription: 'Ground-mounted solar installation set within an open green landscape',
-  },
+  {id:'control',number:'01',title:'Feasibility first.',copy:'KEL undertakes feasibility studies and engineering evaluation for rooftop and ground-mounted solar systems.',note:'ASSESSMENT / DESIGN',image:'/media/kel-engineering-plans.webp',imageDescription:'Engineering planning photograph in the KEL company profile'},
+  {id:'value',number:'02',title:'From plans to power.',copy:'The company profile documents supply, installation, testing and commissioning of the Munshiganj 25 kWp and Feni 5 kWp on-grid rooftop systems.',note:'SUPPLY / COMMISSIONING',image:'/media/kel-munshiganj-rooftop.webp',imageDescription:'25 kWp Munshiganj rooftop system photograph'},
+  {id:'environment',number:'03',title:'Local engineering.',copy:'A multidisciplinary team and a four-decade record in Bangladesh inform design, management and construction supervision.',note:'POWER / BANGLADESH',image:'/media/kel-feni-school.webp',imageDescription:'Fulgazi school site in Feni, with a documented 5 kWp system'},
 ]
 
 export default function Benefits() {
@@ -33,13 +15,13 @@ export default function Benefits() {
   return (
     <section id="benefits" className="benefits-section benefits-section--cinematic" aria-labelledby="benefits-heading" ref={ref}>
       <div className="section-overline section-overline--benefits" data-reveal>
-        <span className="index-mark"><span className="index-mark__cross">+</span> THE CASE FOR SOLAR</span>
+        <span className="index-mark"><span className="index-mark__cross">+</span> KEL / ENGINEERING CAPABILITIES</span>
         <span className="overline-right">06 / BEYOND THE PANELS</span>
       </div>
 
       <div className="benefits-intro benefits-intro--cinematic" data-reveal>
-        <h2 id="benefits-heading">A brighter<br /><em>equation.</em></h2>
-        <p>Solar is more than a different way to generate electricity. It's a different way to think about the energy around us.</p>
+        <h2 id="benefits-heading">Experience<br /><em>in action.</em></h2>
+        <p>KEL's documented capabilities cover feasibility, detailed design, supply, installation and commissioning.</p>
       </div>
 
       <div className="benefits-showcase">
@@ -58,12 +40,12 @@ export default function Benefits() {
             <span className="benefits-showcase__counter">{selected.number} <span>/</span> 03</span>
           </div>
           <figcaption className="visually-hidden" aria-live="polite" aria-atomic="true">
-            {selected.imageDescription}. Generated conceptual illustration, not a photograph of a Knash Engineers Limited project.
+            {selected.imageDescription}. Source: official KEL company profile.
           </figcaption>
         </figure>
 
         <div className="benefits-showcase__stories" data-reveal aria-label="Explore solar benefits">
-          <div className="benefits-showcase__instruction"><span>THREE REASONS TO LOOK AHEAD</span><span>SELECT TO EXPLORE ↗</span></div>
+          <div className="benefits-showcase__instruction"><span>THREE AREAS OF EXPERIENCE</span><span>SELECT TO EXPLORE ↗</span></div>
           {reasons.map((item) => (
             <button type="button" key={item.id}
               className={`benefits-story ${active === item.id ? 'benefits-story--active' : ''}`}
@@ -80,7 +62,7 @@ export default function Benefits() {
               <span className="benefits-story__progress" aria-hidden="true" />
             </button>
           ))}
-          <p className="benefits-showcase__disclaimer">Actual savings and suitability depend on consumption, location, equipment and system design. Images are generated concepts.</p>
+          <p className="benefits-showcase__disclaimer">System performance depends on site conditions and engineering design. Images were provided in the KEL company profile.</p>
         </div>
       </div>
 

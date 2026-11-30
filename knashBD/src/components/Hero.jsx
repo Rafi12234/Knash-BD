@@ -73,13 +73,13 @@ export default function Hero() {
         </div>
 
         <div className="hero-content">
-          <div className="hero-eyebrow"><span className="eyebrow-rule" /> THE FUTURE LOOKS BRIGHTER FROM HERE</div>
+          <div className="hero-eyebrow"><span className="eyebrow-rule" /> ESTABLISHED 1983 / ENGINEERING ACROSS BANGLADESH</div>
           <h1 className="hero-heading" id="hero-title">
-            <span className="hero-line-mask"><span className="hero-line hero-line--first">Energy for</span></span>
-            <span className="hero-line-mask"><span className="hero-line hero-line--second">what's <em>next.</em></span></span>
+            <span className="hero-line-mask"><span className="hero-line hero-line--first">Engineering a</span></span>
+            <span className="hero-line-mask"><span className="hero-line hero-line--second"><em>Sustainable</em> Tomorrow.</span></span>
           </h1>
           <div className="hero-content-footer">
-            <p>Solar isn't only about generating power. It's about seeing what the future could become.</p>
+            <p>Design, supervision and project management for power, solar, civil and architectural engineering.</p>
             <div className="hero-links">
               <a className="hero-action-primary" href="#approach">
                 Discover our approach <span className="hero-action-arrow"><ArrowIcon diagonal /></span>
@@ -89,10 +89,10 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="hero-edge-label" aria-hidden="true">THOUGHTFULLY / SOLAR</div>
+        <div className="hero-edge-label" aria-hidden="true">KEL / EST. 1983</div>
 
         <div className="hero-bottom-rail">
-          <span className="hero-rail-index">01 <span className="hero-rail-slash">/</span> ENERGY, REIMAGINED</span>
+          <span className="hero-rail-index">01 <span className="hero-rail-slash">/</span> HERO VISUALISATION · REAL PROJECTS BELOW</span>
           <button
             type="button"
             className="hero-motion-button"

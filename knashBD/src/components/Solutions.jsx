@@ -1,38 +1,11 @@
 import { useState } from 'react'
 import useReveal from './useReveal'
 
-// Photographic concept studies. These images are not photos of Knash Engineers Limited client projects.
+// Selected documented solar work; feasibility capacities are not built capacity.
 const applications = [
-  {
-    id: 'residential',
-    index: '01',
-    title: 'Residential',
-    subtitle: 'Where everyday life meets solar.',
-    details: 'Thoughtful rooftop solar concepts for homes and living spaces, planned around the shape of each building.',
-    caption: 'ROOFTOP STUDY / PRIVATE SPACES',
-    image: '/media/solar-residential.webp',
-    imageAlt: 'Modern white home with black roof-mounted solar panels in a landscaped garden',
-  },
-  {
-    id: 'commercial',
-    index: '02',
-    title: 'Commercial',
-    subtitle: 'Put working spaces to work.',
-    details: 'Solar applications for commercial and industrial rooftops, where available surfaces can serve a bigger purpose.',
-    caption: 'ROOFTOP STUDY / WORKING SPACES',
-    image: '/media/solar-commercial.webp',
-    imageAlt: 'Contemporary commercial building with an extensive rooftop solar panel installation',
-  },
-  {
-    id: 'ground',
-    index: '03',
-    title: 'Ground-mount',
-    subtitle: 'A wider view of possibility.',
-    details: 'Considered arrangements of ground-mounted panels for open sites with room to capture more daylight.',
-    caption: 'FIELD STUDY / OPEN SPACES',
-    image: '/media/solar-ground-mount.webp',
-    imageAlt: 'Ground-mounted photovoltaic array stretching across a grassy green field',
-  },
+  {id:'residential',index:'01',title:'Rooftop solar',subtitle:'25 kWp · Munshiganj',details:'On-grid rooftop project covering feasibility, drawings, design, cost estimation, supply, installation, testing and commissioning.',caption:'DOCUMENTED INSTALLATION / MUNSHIGANJ',image:'/media/kel-munshiganj-array.webp',imageAlt:'25 kWp Munshiganj rooftop photovoltaic modules from KEL company profile'},
+  {id:'commercial',index:'02',title:'Institutional',subtitle:'5,000 kWp · BMA study',details:'Rooftop solar feasibility study for Bangladesh Military Academy. The quoted capacity is for the study, not an installed system.',caption:'FEASIBILITY STUDY / BANGLADESH MILITARY ACADEMY',image:'/media/kel-engineering-plans.webp',imageAlt:'Company engineering photograph; not a BMA installation photo'},
+  {id:'ground',index:'03',title:'Ground-mount',subtitle:'10 MWp & 2 MWp · Studies',details:'Feasibility studies for two land-based solar plants in Munshiganj. KEL does not present these studies as commissioned plants.',caption:'FEASIBILITY STUDIES / MUNSHIGANJ',image:'/media/kel-engineering-plans.webp',imageAlt:'Company engineering photograph; not a ground-mount plant photo'},
 ]
 
 export default function Solutions() {
@@ -43,13 +16,13 @@ export default function Solutions() {
   return (
     <section className="solutions-section" id="solutions" aria-labelledby="solutions-heading" ref={sectionRef}>
       <div className="section-overline" data-reveal>
-        <span className="index-mark"><span className="index-mark__cross">+</span> SOLAR APPLICATIONS</span>
+        <span className="index-mark"><span className="index-mark__cross">+</span> SOLAR PROJECT EXPERIENCE</span>
         <span className="overline-right">05 / FORM MEETS FUNCTION</span>
       </div>
 
       <div className="solutions-intro" data-reveal>
-        <h2 id="solutions-heading">A place for<br /><em>the sun.</em></h2>
-        <p>Different spaces. Different opportunities. One simple idea: use the light that is already here.</p>
+        <h2 id="solutions-heading">Engineering<br /><em>solar futures.</em></h2>
+        <p>From rooftop installations to institutional and ground-mounted feasibility studies, KEL's work spans project planning and execution.</p>
       </div>
 
       <div className="solutions-workspace">
@@ -113,12 +86,12 @@ export default function Solutions() {
           </figcaption>
           <span className="visually-hidden" aria-live="polite" aria-atomic="true">
             {selected.title} solar: {selected.subtitle} {selected.details}
-            This is a generated concept image, not a completed Knash Engineers Limited project.
+            Source images are from the KEL company profile; study-only images are not site photographs.
           </span>
         </figure>
       </div>
       <div className="solutions-endnote" data-reveal>
-        <span>GENERATED CONCEPT IMAGERY — NOT COMPLETED KNASH ENGINEERS LIMITED PROJECTS</span>
+        <span>PROJECT SOURCES / KEL COMPANY PROFILE · STUDY AND INSTALLATION SCOPES IDENTIFIED</span>
         <a href="#benefits">WHY CONSIDER SOLAR? <span aria-hidden="true">↗</span></a>
       </div>
     </section>

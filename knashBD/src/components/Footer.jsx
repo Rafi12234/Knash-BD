@@ -10,6 +10,7 @@ const footerLinks = [
   { title: 'Discover', links: [
     ['How we work', '#process'],
     ['Featured projects', '#projects'],
+    ['Full experience', '#experience'],
     ['Stories & perspectives', '#stories'],
     ['Get a consultation', '#contact'],
   ] },
@@ -22,8 +23,8 @@ export default function Footer() {
   return (
     <footer className="knash-footer" id="footer" ref={sectionRef} aria-label="Knash Engineers Limited footer">
       <div className="footer-opening" data-reveal>
-        <div className="footer-opening-label"><span className="footer-dot" /> ONE BRIGHTER PERSPECTIVE</div>
-        <p>The best way to shape<br />tomorrow is to <em>start today.</em></p>
+        <div className="footer-opening-label"><span className="footer-dot" /> ESTABLISHED 1983 / BANGLADESH</div>
+        <p>Engineering a<br /><em>sustainable tomorrow.</em></p>
         <a href="#contact" className="footer-contact-arrow" aria-label="Get a solar consultation">
           <span aria-hidden="true">↗</span>
         </a>
@@ -35,8 +36,16 @@ export default function Footer() {
             <img src="/kel-logo-dark.svg" className="footer-kel-logo" alt="" width="1242" height="937" loading="lazy" />
             <span className="footer-brand-legal">KNASH ENGINEERS LIMITED</span>
           </a>
-          <p>A considered approach to solar for the spaces we live in, work in, and share.</p>
-          <span className="footer-location">BASED IN BANGLADESH <span aria-hidden="true">↗</span></span>
+          <p>Established in 1983. Conceptual planning, detailed design, supervision, EPC and solar engineering.</p>
+          <address className="kel-footer-contact">
+            House 55, Road 5, Dhanmondi R/A, Dhaka 1205, Bangladesh
+            <a href="tel:+8801323581251">+880 1323581251 (WhatsApp)</a>
+            <a href="mailto:knashepc@gmail.com">knashepc@gmail.com</a>
+            <a href="mailto:knashbd@yahoo.com">knashbd@yahoo.com</a>
+            <a href="tel:+880241063219">+88 02 41063219</a>
+            <span>Other office lines: +88 02 41063221 / 41063226</span>
+            <span>Saturday–Thursday, 9:00 AM–5:00 PM</span>
+          </address>
         </div>
 
         {footerLinks.map((group) => (
@@ -51,7 +60,7 @@ export default function Footer() {
 
       <div className="footer-bottom">
         <span>© {year} KNASH ENGINEERS LIMITED. ALL RIGHTS RESERVED.</span>
-        <span>CONCEPT IMAGERY & DEMONSTRATION CONTENT MAY APPEAR ON THIS SITE.</span>
+        <span>SOLAR PHOTOS & PROJECT DETAILS: KEL PROFILE · HERO FILM: VISUALISATION.</span>
         <a href="#home">BACK TO TOP <span aria-hidden="true">↑</span></a>
       </div>
     </footer>

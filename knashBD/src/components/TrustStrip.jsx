@@ -1,24 +1,9 @@
 import useReveal from './useReveal'
 
 const principles = [
-  {
-    number: '01',
-    word: 'Clarity',
-    line: 'The right questions come first.',
-    detail: 'A considered solar journey should begin with understanding, not assumptions.',
-  },
-  {
-    number: '02',
-    word: 'Intention',
-    line: 'Every detail has a reason.',
-    detail: 'Good design balances the bigger picture with the smallest connections.',
-  },
-  {
-    number: '03',
-    word: 'Continuity',
-    line: 'Think beyond installation day.',
-    detail: 'The long view matters just as much as the first impression.',
-  },
+  {number:'01',word:'1983',line:'Established in Dhaka.',detail:'A private limited engineering firm with a nationwide portfolio of energy and construction-engineering assignments.'},
+  {number:'02',word:'40+',line:'Years in power and energy.',detail:'Long-standing work in power-sector planning, design, supervision and commissioning.'},
+  {number:'03',word:'~50',line:'Permanent staff.',detail:'A multidisciplinary team and an active panel of associate consultants.'},
 ]
 
 function PrecisionMark({ index }) {
@@ -53,16 +38,16 @@ export default function TrustStrip() {
   return (
     <section className="trust-section" id="approach" aria-labelledby="trust-heading" ref={sectionRef}>
       <div className="section-overline" data-reveal>
-        <span className="index-mark"><span className="index-mark__cross">+</span> THE KNASH ENGINEERS LIMITED STANDARD</span>
-        <span className="overline-right">03 / WHAT MATTERS TO US</span>
+        <span className="index-mark"><span className="index-mark__cross">+</span> KEL / COMPANY PROFILE</span>
+        <span className="overline-right">03 / VERIFIED EXPERIENCE</span>
       </div>
       <div className="trust-intro">
         <h2 id="trust-heading" className="trust-heading" data-reveal>
-          Confidence<br />starts <em>here.</em>
+          Engineering<br />since <em>1983.</em>
         </h2>
         <div className="trust-intro-aside" data-reveal>
           <span className="tiny-rule" aria-hidden="true" />
-          <p>Not a list of claims. A way of thinking about the work, from first conversation to the long view.</p>
+          <p>Established in 1983, KEL works across power, solar, civil and architectural engineering in Bangladesh.</p>
         </div>
       </div>
 
@@ -81,7 +66,7 @@ export default function TrustStrip() {
         ))}
       </div>
       <div className="trust-footer" data-reveal>
-        <span>SMALL DETAILS. LARGER PERSPECTIVE.</span>
+        <span>FACTS / OFFICIAL COMPANY PROFILE</span>
         <span className="trust-footer-line" aria-hidden="true" />
         <span>KEL / 2026</span>
       </div>

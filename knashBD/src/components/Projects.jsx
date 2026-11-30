@@ -1,28 +1,12 @@
 import { useRef, useState } from 'react'
 import useReveal from './useReveal'
 
-// Concept imagery only. Replace these studies with verified client projects.
+// Completed rooftop systems and feasibility assignments from KEL's company profile.
 const studies = [
-  { number: '01', short: 'Residential', tab: 'Home', category: 'LIVING SPACES',
-    headline: 'Where life meets light.',
-    description: 'A considered rooftop solar concept for the spaces we call home.',
-    image: '/media/portfolio-residential.webp',
-    alt: 'Contemporary house with dark solar panels, surrounded by green landscaping' },
-  { number: '02', short: 'Commercial', tab: 'Business', category: 'WORKING SPACES',
-    headline: 'Room to make an impact.',
-    description: 'Imagining larger roofs as an opportunity to generate useful energy.',
-    image: '/media/portfolio-commercial.webp',
-    alt: 'Commercial building with a photovoltaic rooftop' },
-  { number: '03', short: 'Ground-mount', tab: 'Ground', category: 'OPEN LANDSCAPES',
-    headline: 'Power, with perspective.',
-    description: 'Open land, carefully arranged panels, and a view of what is possible.',
-    image: '/media/portfolio-ground.webp',
-    alt: 'Ground-mounted solar modules stretching across a green field' },
-  { number: '04', short: 'Shared spaces', tab: 'Shared', category: 'COMMUNITY & CAMPUS',
-    headline: 'A brighter place to gather.',
-    description: 'Exploring how solar-ready architecture can serve the spaces we share.',
-    image: '/media/portfolio-community.webp',
-    alt: 'Solar-covered building surrounded by greenery' },
+  {number:'01',short:'Munshiganj',tab:'25 kWp',category:'25 kWp / DOCUMENTED INSTALLATION',headline:'Rooftop solar in service.',description:'On-grid Munshiganj rooftop system: feasibility, drawings and design, cost estimate, supply, installation, testing and commissioning.',image:'/media/kel-munshiganj-array.webp',alt:'Munshiganj rooftop system photograph',scope:'Completed installation'},
+  {number:'02',short:'Feni school',tab:'5 kWp',category:'5 kWp / DOCUMENTED INSTALLATION',headline:'Solar at a school.',description:'Fulgazi Government Pilot High School: on-grid rooftop feasibility, design, supply, installation, testing and commissioning.',image:'/media/kel-feni-school.webp',alt:'Fulgazi school rooftop system photograph',scope:'Completed installation'},
+  {number:'03',short:'BMA study',tab:'BMA',category:'5,000 kWp / FEASIBILITY STUDY',headline:'Designing for scale.',description:'Bangladesh Military Academy: rooftop solar feasibility study only. The capacity is not claimed as installed.',image:'/media/kel-engineering-plans.webp',alt:'Engineering planning photograph, not the BMA site',scope:'Feasibility study'},
+  {number:'04',short:'Ground study',tab:'Land',category:'10 MWp + 2 MWp / FEASIBILITY STUDIES',headline:'Assessing land-based solar.',description:'Munshiganj: studies for 10 MWp and 2 MWp ground-mounted plants. No completed installation is claimed.',image:'/media/kel-engineering-plans.webp',alt:'Engineering photo; not a ground-mount project site',scope:'Feasibility studies'},
 ]
 
 export default function Projects() {
@@ -47,18 +31,18 @@ export default function Projects() {
   return (
     <section id="projects" className="projects-section" aria-labelledby="projects-heading" ref={sectionRef}>
       <div className="section-overline projects-overline" data-reveal>
-        <span className="index-mark"><span className="index-mark__cross">+</span> A PORTFOLIO OF POSSIBILITY</span>
-        <span className="overline-right">08 / SELECTED VISUAL STUDIES</span>
+        <span className="index-mark"><span className="index-mark__cross">+</span> SELECTED EXPERIENCE / OFFICIAL COMPANY PROFILE</span>
+        <span className="overline-right">08 / SOLAR ASSIGNMENTS</span>
       </div>
       <div className="projects-intro" data-reveal>
-        <h2 id="projects-heading">Places for<br /><em>possibility.</em></h2>
+        <h2 id="projects-heading">Engineering<br /><em>in practice.</em></h2>
         <div className="projects-intro-aside">
           <span className="projects-intro-line" aria-hidden="true" />
-          <p>One source of energy. Many ways to put it to work. Explore four possibilities for solar in the spaces around us.</p>
-          <span className="projects-select-label">SELECT A SCENE <span aria-hidden="true">↘</span></span>
+          <p>Explore documented rooftop installations and feasibility assignments. Study capacities are clearly distinguished from commissioned work.</p>
+          <span className="projects-select-label">SELECT AN ASSIGNMENT <span aria-hidden="true">↘</span></span>
         </div>
       </div>
-      <div className="projects-accordion" data-reveal aria-label="Select a solar project concept">
+      <div className="projects-accordion" data-reveal aria-label="Explore documented KEL assignments">
         {studies.map((study, index) => {
           const selected = index === active
           return (
@@ -69,7 +53,7 @@ export default function Projects() {
               <button type="button" className="projects-pane-surface"
                 ref={(element) => { buttonsRef.current[index] = element }}
                 aria-pressed={selected}
-                aria-label={study.number + ' ' + study.short + '. ' + study.headline + ' ' + study.description + ' Concept image, not a completed Knash Engineers Limited project.'}
+                aria-label={study.number + ' ' + study.short + '. ' + study.headline + ' ' + study.description + ' Scope: ' + study.scope + '.'}
                 onFocus={() => setActive(index)}
                 onClick={() => setActive(index)}
                 onKeyDown={(event) => handleKeys(event, index)}>
@@ -77,7 +61,7 @@ export default function Projects() {
                   loading="lazy" decoding="async" />
                 <span className="projects-pane-shade" aria-hidden="true" />
                 <span className="projects-pane-top" aria-hidden="true">
-                  <span>KNASH ENGINEERS LIMITED / VISION {study.number}</span><span>+</span>
+                  <span>KEL / PROJECT {study.number}</span><span>+</span>
                 </span>
                 <span className="projects-pane-headline" aria-hidden="true">{study.headline}</span>
                 <span className="projects-pane-bottom" aria-hidden="true">
@@ -88,7 +72,7 @@ export default function Projects() {
               </button>
               {selected && (
                 <button type="button" className="projects-next" onClick={() => setActive(nextIndex)}
-                  aria-label={'Next concept: ' + next.short}>
+                  aria-label={'Next assignment: ' + next.short}>
                   <img src={next.image} alt="" aria-hidden="true" loading="lazy" />
                   <span aria-hidden="true">↗</span>
                 </button>
@@ -98,9 +82,9 @@ export default function Projects() {
         })}
       </div>
       <div className="projects-endnote" data-reveal>
-        <span>GENERATED CONCEPTS / NOT COMPLETED KNASH ENGINEERS LIMITED PROJECTS</span>
+        <span>PROJECT PHOTOS FROM COMPANY PROFILE / STUDIES ARE NOT COMPLETED INSTALLATIONS</span>
         <span className="projects-endnote-line" aria-hidden="true" />
-        <a href="#process">EXPLORE OUR PROCESS <span aria-hidden="true">↗</span></a>
+        <a href="#experience">FULL EXPERIENCE REGISTER <span aria-hidden="true">↗</span></a>
       </div>
       <p className="visually-hidden" aria-live="polite" aria-atomic="true">
         Showing {studies[active].short}: {studies[active].alt}. {studies[active].description}

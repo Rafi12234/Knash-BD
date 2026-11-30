@@ -1,32 +1,12 @@
 import { useState } from 'react'
 import useReveal from './useReveal'
 
-// Concept photography, not documentation of completed client installations.
+// A typical pathway drawn from KEL's documented engineering capabilities.
 const steps = [
-  {
-    number: '01', title: 'Consultation', label: 'DISCOVERY / FIRST CONVERSATION',
-    description: 'We listen first: your energy needs, the space, and the goals that will shape a suitable solar solution.',
-    image: '/media/how-work-consultation.webp', alt: 'Solar specialist discussing a possible installation with a client',
-    icon: 'conversation',
-  },
-  {
-    number: '02', title: 'Site Assessment', label: 'SURVEY / SITE CONDITIONS',
-    description: 'We review roof or land conditions, available sunlight, access, and practical requirements before moving ahead.',
-    image: '/media/how-work-assessment.webp', alt: 'Solar rooftop design and site assessment on a laptop',
-    icon: 'survey',
-  },
-  {
-    number: '03', title: 'Installation', label: 'EQUIPMENT / INSTALLATION',
-    description: 'Mounting structures, photovoltaic panels, and electrical equipment come together with care for site details and safety.',
-    image: '/media/how-work-installation.webp', alt: 'Solar panel installers securing modules on a rooftop',
-    icon: 'tools',
-  },
-  {
-    number: '04', title: 'Activation', label: 'TESTING / COMMISSIONING',
-    description: 'The installed system is checked, tested, and commissioned, followed by practical guidance for operation.',
-    image: '/media/how-work-activation.webp', alt: 'Solar technician inspecting an inverter',
-    icon: 'power',
-  },
+  {number:'01',title:'Feasibility',label:'SURVEY / SITE STUDY',description:'Site studies and feasibility assessment identify requirements, constraints and possible system configurations.',image:'/media/kel-engineering-plans.webp',alt:'Engineering planning photograph supplied in company profile',icon:'conversation'},
+  {number:'02',title:'Design',label:'DRAWINGS / COST ESTIMATE',description:'Drawings, engineering design, technical specifications and cost estimates guide planning before installation.',image:'/media/kel-munshiganj-roof-view.webp',alt:'Munshiganj rooftop solar project photograph',icon:'survey'},
+  {number:'03',title:'Installation',label:'SUPPLY / INSTALL',description:'Where within the project contract, KEL supplies and installs solar equipment to the developed system plan.',image:'/media/kel-munshiganj-array.webp',alt:'Solar modules at the documented Munshiganj installation',icon:'tools'},
+  {number:'04',title:'Commissioning',label:'TEST / COMMISSION',description:'Testing and commissioning complete the system work, as documented for rooftop systems in Munshiganj and Feni.',image:'/media/kel-feni-equipment.webp',alt:'Electrical equipment photographed at the Feni school system',icon:'power'},
 ]
 
 function StageIcon({ type }) {
@@ -66,14 +46,14 @@ export default function Process() {
   return (
     <section id="process" className="kn-work" ref={sectionRef} aria-labelledby="kn-work-heading">
       <div className="kn-work__hero">
-        <img className="kn-work__hero-image" src="/media/how-work-hero.webp" alt=""
+        <img className="kn-work__hero-image" src="/media/kel-munshiganj-array.webp" alt=""
           width="1280" height="880" loading="lazy" decoding="async" />
         <span className="kn-work__hero-wash" aria-hidden="true" />
         <div className="kn-work__hero-content" data-reveal>
-          <p className="kn-work__eyebrow"><span /> KNASH ENGINEERS LIMITED / THE INSTALLATION JOURNEY</p>
+          <p className="kn-work__eyebrow"><span /> KNASH ENGINEERS LIMITED / FROM FEASIBILITY TO COMMISSIONING</p>
           <h2 id="kn-work-heading">How We Work <span className="kn-work__dash">—</span><em>Installation process</em></h2>
           <span className="kn-work__heading-mark" aria-hidden="true" />
-          <p className="kn-work__hero-intro">From the first conversation to the final connection.</p>
+          <p className="kn-work__hero-intro">An engineering pathway shaped by each assignment's agreed scope.</p>
         </div>
       </div>
 
@@ -121,7 +101,7 @@ export default function Process() {
             <span className="kn-work__narrative-index">THE PROCESS / {selected.number} — 04</span>
             <p className="kn-work__narrative-copy" key={selected.number}>{selected.description}</p>
             <span className="kn-work__narrative-rule" aria-hidden="true" />
-            <span className="kn-work__narrative-label">CONCEPT IMAGERY</span>
+            <span className="kn-work__narrative-label">KEL / DOCUMENTED PROJECT PHOTOGRAPHY</span>
           </div>
         </div>
       </div>
