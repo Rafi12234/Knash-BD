@@ -11,7 +11,7 @@ const footerLinks = [
     ['How we work', '#process'],
     ['Featured projects', '#projects'],
     ['Full experience', '#experience'],
-    ['Stories & perspectives', '#stories'],
+    ['Project stories', '#stories'],
     ['Get a consultation', '#contact'],
   ] },
 ]
@@ -39,7 +39,7 @@ export default function Footer() {
           <p>Established in 1983. Conceptual planning, detailed design, supervision, EPC and solar engineering.</p>
           <address className="kel-footer-contact">
             House 55, Road 5, Dhanmondi R/A, Dhaka 1205, Bangladesh
-            <a href="tel:+8801323581251">+880 1323581251 (WhatsApp)</a>
+            <a href="https://wa.me/8801323581251" target="_blank" rel="noopener noreferrer">+880 1323581251 (WhatsApp)</a>
             <a href="mailto:knashepc@gmail.com">knashepc@gmail.com</a>
             <a href="mailto:knashbd@yahoo.com">knashbd@yahoo.com</a>
             <a href="tel:+880241063219">+88 02 41063219</a>

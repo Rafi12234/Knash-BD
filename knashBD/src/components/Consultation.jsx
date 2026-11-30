@@ -8,7 +8,9 @@ const projectTypes = [
   { id: 'Residential', index: '01' },
   { id: 'Commercial', index: '02' },
   { id: 'Ground-mounted', index: '03' },
-  { id: 'Not sure yet', index: '04' },
+  { id: 'Industrial / EPC', index: '04' },
+  { id: 'Engineering study', index: '05' },
+  { id: 'Not sure yet', index: '06' },
 ]
 
 const initialDetails = {
@@ -22,7 +24,7 @@ const initialDetails = {
 
 function enquiryText(details) {
   return [
-    'SOLAR CONSULTATION REQUEST — KNASH ENGINEERS LIMITED',
+    'PROJECT ENQUIRY — KNASH ENGINEERS LIMITED',
     '',
     `Name: ${details.name.trim()}`,
     `Email: ${details.email.trim()}`,
@@ -67,7 +69,7 @@ export default function Consultation() {
     setCopied(false)
     setCopyFailed(false)
     if (contactEmail) {
-      const subject = encodeURIComponent(`Solar consultation — ${details.project}`)
+      const subject = encodeURIComponent(`Project enquiry — ${details.project}`)
       const body = encodeURIComponent(draft)
       // Opening a mail composer is not the same as successfully sending an email.
       window.location.href = `mailto:${contactEmail}?subject=${subject}&body=${body}`
@@ -115,7 +117,7 @@ export default function Consultation() {
 
         <div className="consult-form-side" data-reveal>
           <div className="consult-form-heading">
-            <span>01 — YOUR SOLAR IDEA</span>
+            <span>01 — YOUR PROJECT</span>
             <span aria-hidden="true">↗</span>
           </div>
           <h3>Let's talk about<br /><em>your project.</em></h3>

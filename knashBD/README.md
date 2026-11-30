@@ -55,3 +55,6 @@ Replace all promotional brand marks, project claims, company facts and testimoni
 
 ## Company profile content (November 2026)
 Company details, contacts, company history, institution names and selected assignment scopes are based on the client-supplied six-page KNASH_Company_Profile.pdf. Capacities in feasibility studies must never be treated as installed capacities. Solar photographs supplied in the PDF are low resolution and should be replaced by original high-resolution photography when available. The original ambient hero video remains an illustrative visualisation and should not be represented as a completed KEL installation. The contact form opens a mail composer to knashepc@gmail.com by default; it does not send from the website automatically.
+
+### Contact configuration
+The official company-profile email is `knashepc@gmail.com` (the default recipient). `.env.example` contains the same address. Set `VITE_CONTACT_EMAIL` in Vercel's project environment as needed. This creates a mailto draft only; a form backend is not configured.
