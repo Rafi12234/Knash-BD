@@ -3,9 +3,9 @@ import useReveal from './useReveal'
 
 // Selected documented solar work; feasibility capacities are not built capacity.
 const applications = [
-  {id:'residential',index:'01',title:'Rooftop solar',subtitle:'25 kWp · Munshiganj',details:'On-grid rooftop project covering feasibility, drawings, design, cost estimation, supply, installation, testing and commissioning.',caption:'DOCUMENTED INSTALLATION / MUNSHIGANJ',image:'/media/kel-munshiganj-array.webp',imageAlt:'25 kWp Munshiganj rooftop photovoltaic modules from KEL company profile'},
-  {id:'commercial',index:'02',title:'Institutional',subtitle:'5,000 kWp · BMA study',details:'Rooftop solar feasibility study for Bangladesh Military Academy. The quoted capacity is for the study, not an installed system.',caption:'FEASIBILITY STUDY / BANGLADESH MILITARY ACADEMY',image:'/media/kel-engineering-plans.webp',imageAlt:'Company engineering photograph; not a BMA installation photo'},
-  {id:'ground',index:'03',title:'Ground-mount',subtitle:'10 MWp & 2 MWp · Studies',details:'Feasibility studies for two land-based solar plants in Munshiganj. KEL does not present these studies as commissioned plants.',caption:'FEASIBILITY STUDIES / MUNSHIGANJ',image:'/media/kel-engineering-plans.webp',imageAlt:'Company engineering photograph; not a ground-mount plant photo'},
+  {id:'residential',index:'01',title:'Rooftop solar',subtitle:'25 kWp · Munshiganj',details:'On-grid rooftop project covering feasibility, drawings, design, cost estimation, supply, installation, testing and commissioning.',caption:'CONCEPT VISUAL / DOCUMENTED ROOFTOP SCOPE',image:'/media/solar-residential.webp',imageAlt:'Conceptual visualisation of rooftop solar; not the Munshiganj installation'},
+  {id:'commercial',index:'02',title:'Institutional',subtitle:'5,000 kWp · BMA study',details:'Rooftop solar feasibility study for Bangladesh Military Academy. The quoted capacity is for the study, not an installed system.',caption:'CONCEPT VISUAL / BMA FEASIBILITY STUDY',image:'/media/solar-commercial.webp',imageAlt:'Conceptual visualisation of institutional solar; not the BMA site'},
+  {id:'ground',index:'03',title:'Ground-mount',subtitle:'10 MWp & 2 MWp · Studies',details:'Feasibility studies for two land-based solar plants in Munshiganj. KEL does not present these studies as commissioned plants.',caption:'CONCEPT VISUAL / LAND-BASED SOLAR STUDIES',image:'/media/solar-ground-mount.webp',imageAlt:'Conceptual visualisation of ground-mounted solar; not a completed plant'},
 ]
 
 export default function Solutions() {
@@ -86,12 +86,12 @@ export default function Solutions() {
           </figcaption>
           <span className="visually-hidden" aria-live="polite" aria-atomic="true">
             {selected.title} solar: {selected.subtitle} {selected.details}
-            Source images are from the KEL company profile; study-only images are not site photographs.
+            Images are conceptual illustrations, not photographs of KEL project sites.
           </span>
         </figure>
       </div>
       <div className="solutions-endnote" data-reveal>
-        <span>PROJECT SOURCES / KEL COMPANY PROFILE · STUDY AND INSTALLATION SCOPES IDENTIFIED</span>
+        <span>PROJECT DETAILS FROM KEL PROFILE · IMAGES ARE ILLUSTRATIVE</span>
         <a href="#benefits">WHY CONSIDER SOLAR? <span aria-hidden="true">↗</span></a>
       </div>
     </section>

@@ -237,7 +237,7 @@ export default function Projects() {
       <div className="projects-endnote" data-reveal>
         <span>ORIGINAL PHOTOGRAPHS / INSTALLED SYSTEMS / MUNSHIGANJ & FENI</span>
         <span className="projects-endnote-line" aria-hidden="true" />
-        <a href="#experience">VIEW OTHER STUDIES & EXPERIENCE <span aria-hidden="true">↗</span></a>
+        <a href="#stories">MORE ABOUT KEL’S WORK <span aria-hidden="true">↗</span></a>
       </div>
       <p className="visually-hidden" aria-live="polite" aria-atomic="true">Showing {projects[active].short}: {projects[active].description}</p>
       {viewer && (

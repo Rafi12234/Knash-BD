@@ -10,7 +10,6 @@ const footerLinks = [
   { title: 'Discover', links: [
     ['How we work', '#process'],
     ['Featured projects', '#projects'],
-    ['Full experience', '#experience'],
     ['Project stories', '#stories'],
     ['Get a consultation', '#contact'],
   ] },
@@ -60,7 +59,7 @@ export default function Footer() {
 
       <div className="footer-bottom">
         <span>© {year} KNASH ENGINEERS LIMITED. ALL RIGHTS RESERVED.</span>
-        <span>SOLAR PHOTOS & PROJECT DETAILS: KEL PROFILE · HERO FILM: VISUALISATION.</span>
+        <span>PROJECT PHOTOS: KEL-SUPPLIED · HERO AND PROCESS VISUALS: ILLUSTRATIVE.</span>
         <a href="#home">BACK TO TOP <span aria-hidden="true">↑</span></a>
       </div>
     </footer>

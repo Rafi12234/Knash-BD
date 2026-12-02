@@ -8,7 +8,6 @@ const links = [
   { label: 'Why solar', href: '#benefits' },
   { label: 'Process', href: '#process' },
   { label: 'Projects', href: '#projects' },
-  { label: 'Experience', href: '#experience' },
 ]
 
 function ArrowIcon({ diagonal = false }) {

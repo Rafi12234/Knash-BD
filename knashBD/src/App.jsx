@@ -6,7 +6,6 @@ import Solutions from './components/Solutions'
 import Benefits from './components/Benefits'
 import Process from './components/Process'
 import Projects from './components/Projects'
-import CompanyRecord from './components/CompanyRecord'
 import SocialProof from './components/SocialProof'
 import Consultation from './components/Consultation'
 import Footer from './components/Footer'
@@ -16,7 +15,6 @@ import './phase4.css'
 import './photography.css'
 import './about-cinematic.css'
 import './solutions-overlay.css'
-import './experience.css'
 import './projects.css'
 import './projects-gallery.css'
 import './how-work-premium.css'
@@ -24,7 +22,7 @@ import './social-proof.css'
 import './contact-footer.css'
 import './kel-branding.css'
 import './company-profile.css'
-import './company-record.css'
+import './why-solar.css'
 
 function App() {
   return (
@@ -39,7 +37,6 @@ function App() {
         <Benefits />
         <Process />
         <Projects />
-        <CompanyRecord />
         <SocialProof />
         <Consultation />
       </main>

@@ -1,12 +1,13 @@
 import { useState } from 'react'
 import useReveal from './useReveal'
 
-// A typical pathway drawn from KEL's documented engineering capabilities.
+// Actual KEL capabilities, presented using previously generated conceptual visuals.
+// These images do not depict completed KEL projects.
 const steps = [
-  {number:'01',title:'Feasibility',label:'SURVEY / SITE STUDY',description:'Site studies and feasibility assessment identify requirements, constraints and possible system configurations.',image:'/media/kel-engineering-plans.webp',alt:'Engineering planning photograph supplied in company profile',icon:'conversation'},
-  {number:'02',title:'Design',label:'DRAWINGS / COST ESTIMATE',description:'Drawings, engineering design, technical specifications and cost estimates guide planning before installation.',image:'/media/kel-munshiganj-roof-view.webp',alt:'Munshiganj rooftop solar project photograph',icon:'survey'},
-  {number:'03',title:'Installation',label:'SUPPLY / INSTALL',description:'Where within the project contract, KEL supplies and installs solar equipment to the developed system plan.',image:'/media/kel-munshiganj-array.webp',alt:'Solar modules at the documented Munshiganj installation',icon:'tools'},
-  {number:'04',title:'Commissioning',label:'TEST / COMMISSION',description:'Testing and commissioning complete the system work, as documented for rooftop systems in Munshiganj and Feni.',image:'/media/kel-feni-equipment.webp',alt:'Electrical equipment photographed at the Feni school system',icon:'power'},
+  {number:'01',title:'Feasibility',label:'SURVEY / SITE STUDY',description:'Site studies and feasibility assessment identify requirements, constraints and possible system configurations.',image:'/media/how-work-consultation.webp',alt:'Conceptual illustration of solar feasibility and consultation',icon:'conversation'},
+  {number:'02',title:'Design',label:'DRAWINGS / COST ESTIMATE',description:'Drawings, engineering design, technical specifications and cost estimates guide planning before installation.',image:'/media/how-work-assessment.webp',alt:'Conceptual illustration of solar site planning and engineering design',icon:'survey'},
+  {number:'03',title:'Installation',label:'SUPPLY / INSTALL',description:'Where within the project contract, KEL supplies and installs solar equipment to the developed system plan.',image:'/media/how-work-installation.webp',alt:'Conceptual illustration of technicians installing a rooftop solar system',icon:'tools'},
+  {number:'04',title:'Commissioning',label:'TEST / COMMISSION',description:'Testing and commissioning complete the system work, as documented for rooftop systems in Munshiganj and Feni.',image:'/media/how-work-activation.webp',alt:'Conceptual illustration of electrical equipment commissioning',icon:'power'},
 ]
 
 function StageIcon({ type }) {
@@ -46,7 +47,7 @@ export default function Process() {
   return (
     <section id="process" className="kn-work" ref={sectionRef} aria-labelledby="kn-work-heading">
       <div className="kn-work__hero">
-        <img className="kn-work__hero-image" src="/media/kel-munshiganj-array.webp" alt=""
+        <img className="kn-work__hero-image" src="/media/how-work-hero.webp" alt=""
           width="1280" height="880" loading="lazy" decoding="async" />
         <span className="kn-work__hero-wash" aria-hidden="true" />
         <div className="kn-work__hero-content" data-reveal>
@@ -101,7 +102,7 @@ export default function Process() {
             <span className="kn-work__narrative-index">THE PROCESS / {selected.number} — 04</span>
             <p className="kn-work__narrative-copy" key={selected.number}>{selected.description}</p>
             <span className="kn-work__narrative-rule" aria-hidden="true" />
-            <span className="kn-work__narrative-label">KEL / DOCUMENTED PROJECT PHOTOGRAPHY</span>
+            <span className="kn-work__narrative-label">CONCEPTUAL PROCESS IMAGERY / NOT PROJECT PHOTOGRAPHY</span>
           </div>
         </div>
       </div>

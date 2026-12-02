@@ -1,0 +1,124 @@
+/* Why Solar — an editorial energy perspective, not a duplicate project accordion. */
+.why-solar {
+  background: #f2f5ef;
+  color: #172a1e;
+  padding: clamp(80px, 8.4vw, 145px) clamp(24px, 6.2vw, 106px) clamp(70px, 7vw, 118px);
+  scroll-margin-top: 80px;
+  overflow: clip;
+}
+.why-solar__overline { border-bottom-color: #c8d8c9; }
+.why-solar__intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.52fr) minmax(210px, .48fr);
+  align-items: end;
+  gap: clamp(25px, 5vw, 90px);
+  padding: clamp(54px, 6vw, 106px) 0 clamp(42px, 4vw, 73px);
+}
+.why-solar__intro h2 {
+  margin: 0; max-width: 1100px;
+  font-size: clamp(70px, 9.4vw, 165px);
+  line-height: .87;
+  letter-spacing: -.09em;
+  font-weight: 740;
+  text-wrap: balance;
+}
+.why-solar__intro h2 em {
+  display: block;
+  margin-top: .08em;
+  font: italic 400 .98em/.93 Georgia, 'Times New Roman', serif;
+  color: #587c61;
+  letter-spacing: -.075em;
+}
+.why-solar__intro > p {
+  color: #64796b; margin: 0 0 8px; max-width: 355px;
+  font-size: clamp(14px, 1.1vw, 18px); line-height: 1.72;
+}
+.why-solar__visual {
+  width: 100%;
+  margin: 0;
+  position: relative;
+  isolation: isolate;
+  height: clamp(330px, 36vw, 570px);
+  overflow: hidden;
+  background: #a2b7ad;
+}
+.why-solar__visual > img {
+  position: absolute; display: block;
+  inset: 0; width: 100%; height: 100%;
+  object-fit: cover; object-position: center 58%;
+  transform: scale(1.005);
+  filter: saturate(.94) contrast(1.06);
+  transition: transform 1400ms cubic-bezier(.19,1,.22,1);
+}
+.why-solar__visual:hover > img { transform: scale(1.035); }
+.why-solar__visual-shade {
+  position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(180deg,rgba(10,31,23,.23),transparent 32%,transparent 45%,rgba(8,31,23,.66) 100%);
+}
+.why-solar__visual-note {
+  position: absolute; left: clamp(22px, 3vw, 49px); right: clamp(22px, 3vw, 49px); bottom: clamp(22px, 3vw, 49px);
+  display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  color: #fff; font-size: clamp(9px, .68vw, 11px);
+  font-weight: 750; line-height: 1.5; letter-spacing: .12em;
+  text-shadow: 0 1px 4px rgba(0,0,0,.25);
+}
+.why-solar__reasons {
+  display: grid; grid-template-columns: repeat(3, minmax(0,1fr));
+  border-top: 1px solid #c7d5c8;
+  margin-top: clamp(44px, 5vw, 82px);
+}
+.why-solar__reason {
+  min-width: 0;
+  padding: clamp(26px, 3vw, 48px) clamp(20px, 3.4vw, 64px) clamp(35px, 4vw, 63px);
+  border-right: 1px solid #c7d5c8;
+}
+.why-solar__reason:first-child { padding-left: 0; }
+.why-solar__reason:last-child { border-right: none; padding-right: 0; }
+.why-solar__number { color: #738e78; font: italic 16px Georgia,serif; }
+.why-solar__reason h3 {
+  margin: clamp(24px, 2.8vw, 45px) 0 18px;
+  max-width: 350px;
+  font-size: clamp(30px, 3.1vw, 52px); font-weight: 690; line-height: 1.03; letter-spacing: -.072em;
+  text-wrap: balance;
+}
+.why-solar__reason p {
+  margin: 0; max-width: 385px; color: #627566;
+  font-size: clamp(12px, 1vw, 15px); line-height: 1.75;
+}
+.why-solar__reason-label {
+  display: block; margin-top: clamp(24px, 2.8vw, 45px);
+  color: #688774; font-size: 9px; letter-spacing: .14em; font-weight: 750;
+}
+.why-solar__endnote {
+  display: flex; justify-content: space-between; align-items: center; gap: 18px;
+  border-top: 1px solid #c7d5c8; padding-top: 25px;
+  color: #788b7b; font-size: 9px; font-weight: 750; letter-spacing: .12em;
+}
+.why-solar__endnote a { color: #2c633c; white-space: nowrap; }
+.why-solar__endnote a span { margin-left: 14px; font-size: 16px; }
+.why-solar__endnote a:hover { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 950px) {
+ .why-solar__intro { grid-template-columns: 1fr; gap: 24px; }
+ .why-solar__intro h2 { font-size: clamp(70px, 12vw, 110px); }
+ .why-solar__intro > p { max-width: 610px; }
+ .why-solar__visual { height: clamp(330px, 53vw, 525px); }
+ .why-solar__reason { padding-inline: 20px; }
+ .why-solar__reason h3 { font-size: clamp(28px, 3.6vw, 41px); }
+}
+@media (max-width: 660px) {
+ .why-solar { padding: 78px 22px 65px; }
+ .why-solar__intro { padding: 52px 0 37px; }
+ .why-solar__intro h2 { font-size: clamp(61px, 13.2vw, 86px); }
+ .why-solar__visual { height: 340px; }
+ .why-solar__reasons { margin-top: 33px; grid-template-columns: 1fr; }
+ .why-solar__reason, .why-solar__reason:first-child, .why-solar__reason:last-child {
+   padding: 25px 0 28px; border-right: none; border-bottom: 1px solid #c7d5c8;
+ }
+ .why-solar__reason h3 { margin: 18px 0 12px; font-size: clamp(31px, 8vw, 43px); }
+ .why-solar__reason-label { margin-top: 19px; }
+ .why-solar__endnote { flex-wrap: wrap; padding-top: 23px; line-height: 1.7; }
+ .why-solar__visual-note { left: 18px; right: 18px; bottom: 17px; }
+}
+@media (prefers-reduced-motion: reduce) {
+ .why-solar__visual > img { transition: none !important; transform: none !important; }
+}
