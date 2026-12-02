@@ -17,7 +17,7 @@ export const institutions = [
 ]
 export const solarExperience = [
   {name:'Munshiganj on-grid rooftop system',capacity:'25 kWp',status:'Supply, installation, testing & commissioning',scope:'Feasibility, design, drawings, cost estimation, supply, installation, testing and commissioning',image:'/media/kel-munshiganj-array.webp',photo:'Site photograph'},
-  {name:'Fulgazi Government Pilot High School, Feni',capacity:'5 kWp',status:'Supply, installation, testing & commissioning',scope:'On-grid rooftop feasibility, drawings and design, cost estimation, supply, installation, testing and commissioning',image:'/media/kel-feni-school.webp',photo:'Site photograph'},
+  {name:'Fulgazi Government Pilot High School, Feni',capacity:'5 kWp',status:'Supply, installation, testing & commissioning',scope:'On-grid rooftop feasibility, drawings and design, cost estimation, supply, installation, testing and commissioning',image:'/media/kel-feni-5kwp-01.webp',photo:'Original site photograph'},
   {name:'Bangladesh Military Academy',capacity:'5,000 kWp',status:'Feasibility study',scope:'Feasibility study for rooftop solar',image:'/media/kel-engineering-plans.webp',photo:'General engineering photograph; not the site'},
   {name:'Bandarban Cantonment',capacity:'800 kWp',status:'Feasibility study',scope:'Feasibility study for rooftop solar'},
   {name:'Border Guard Bangladesh',capacity:'400 kWp',status:'Feasibility study',scope:'Feasibility study for rooftop solar'},
