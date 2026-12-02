@@ -91,12 +91,12 @@ export default function About() {
     <section className="about-cinematic" id="about" aria-labelledby="about-heading" ref={sectionRef}>
       <div className="about-cinematic__scene" aria-hidden="true">
         <picture>
-          <source media="(max-width: 700px)" srcSet="/media/kel-engineering-plans.webp" />
+          <source media="(max-width: 700px)" srcSet="/media/about-solar-landscape-mobile.webp" />
           <img
-            src="/media/kel-engineering-plans.webp"
+            src="/media/about-solar-landscape-wide.webp"
             alt=""
-            width="545"
-            height="271"
+            width="1920"
+            height="1080"
             loading="lazy"
             decoding="async"
           />
