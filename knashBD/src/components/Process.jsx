@@ -51,7 +51,6 @@ export default function Process() {
           width="1280" height="880" loading="lazy" decoding="async" />
         <span className="kn-work__hero-wash" aria-hidden="true" />
         <div className="kn-work__hero-content" data-reveal>
-          <p className="kn-work__eyebrow"><span /> KNASH ENGINEERS LIMITED / FROM FEASIBILITY TO COMMISSIONING</p>
           <h2 id="kn-work-heading">How We Work <span className="kn-work__dash">—</span><em>Installation process</em></h2>
           <span className="kn-work__heading-mark" aria-hidden="true" />
           <p className="kn-work__hero-intro">An engineering pathway shaped by each assignment's agreed scope.</p>
@@ -99,10 +98,8 @@ export default function Process() {
             ))}
           </div>
           <div className="kn-work__narrative" aria-live="polite" aria-atomic="true">
-            <span className="kn-work__narrative-index">THE PROCESS / {selected.number} — 04</span>
             <p className="kn-work__narrative-copy" key={selected.number}>{selected.description}</p>
-            <span className="kn-work__narrative-rule" aria-hidden="true" />
-            <span className="kn-work__narrative-label">CONCEPTUAL PROCESS IMAGERY / NOT PROJECT PHOTOGRAPHY</span>
+            <span className="kn-work__narrative-label">Illustrative images</span>
           </div>
         </div>
       </div>

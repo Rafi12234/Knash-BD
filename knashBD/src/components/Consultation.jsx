@@ -91,14 +91,9 @@ export default function Consultation() {
 
   return (
     <section id="contact" className="consult-section" aria-labelledby="consult-title" ref={sectionRef}>
-      <div className="section-overline consult-overline" data-reveal>
-        <span className="index-mark"><span className="index-mark__cross">+</span> FROM POSSIBILITY TO PLAN</span>
-        <span className="overline-right">10 / START A CONVERSATION</span>
-      </div>
 
       <div className="consult-layout">
         <div className="consult-story" data-reveal>
-          <p className="consult-eyebrow"><span className="consult-eyebrow-line" /> A CONSIDERED FIRST STEP</p>
           <h2 id="consult-title">From concept<br />to <em>commissioning.</em></h2>
           <div className="consult-story-bottom">
             <p>Tell us about your project. KEL provides engineering, EPC, supply and solar services across Bangladesh.</p>
@@ -112,14 +107,9 @@ export default function Consultation() {
               <span className="consult-orbit-tick consult-orbit-tick--d" />
             </div>
           </div>
-          <div className="consult-story-foot"><span>KNASH ENGINEERS LIMITED / BANGLADESH</span><span>DHANMONDI OFFICE / DHAKA</span></div>
         </div>
 
         <div className="consult-form-side" data-reveal>
-          <div className="consult-form-heading">
-            <span>01 — YOUR PROJECT</span>
-            <span aria-hidden="true">↗</span>
-          </div>
           <h3>Let's talk about<br /><em>your project.</em></h3>
           <p className="consult-form-lead">Describe a rooftop, ground-mount, EPC or other engineering assignment. Your email application will prepare a message to KEL.</p>
 
@@ -131,7 +121,7 @@ export default function Consultation() {
                   <button type="button" key={type.id}
                     className={`consult-type ${details.project === type.id ? 'consult-type--active' : ''}`}
                     aria-pressed={details.project === type.id} onClick={() => update('project', type.id)}>
-                    <span className="consult-type-index">{type.index}</span> {type.id}
+                    {type.id}
                   </button>
                 ))}
               </div>

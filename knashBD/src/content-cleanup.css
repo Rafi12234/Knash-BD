@@ -1,0 +1,32 @@
+/* Keep the layout balanced after removing decorative editorial labels. */
+.hero-bottom-rail {
+  display: flex;
+  justify-content: flex-end;
+  border-top: 0;
+  padding-top: 0;
+}
+.hero-bottom-rail .hero-motion-button {
+  display: inline-flex;
+  padding: 6px;
+}
+.principle-upper { justify-content: flex-end; }
+.solution-option { grid-template-columns: minmax(0, 1fr) 28px; }
+.solutions-selector-label { font-size: 13px; letter-spacing: 0; }
+.solutions-overlay-meta span:last-child { white-space: normal; }
+.why-solar__reason h3 { margin-top: 0; }
+.why-solar__visual-note { justify-content: flex-end; }
+.kn-work__narrative { grid-template-columns: minmax(0, 1fr) auto; }
+.kn-work__narrative-label { display: block; white-space: normal; text-align: right; }
+.proof-narrative-content { padding-top: 0; }
+.consult-form-side h3 { margin-top: 0; }
+.solutions-endnote, .why-solar__endnote, .projects-endnote, .proof-endnote {
+  justify-content: flex-end;
+}
+.trust-intro, .solutions-intro, .why-solar__intro, .projects-intro, .proof-intro {
+  padding-top: 0;
+}
+.consult-layout { padding-top: 0; }
+@media (max-width: 700px) {
+  .solution-option { grid-template-columns: minmax(0, 1fr) 25px; }
+  .kn-work__narrative-label { margin-top: 10px; text-align: left; }
+}

@@ -37,10 +37,6 @@ export default function TrustStrip() {
   const sectionRef = useReveal()
   return (
     <section className="trust-section" id="approach" aria-labelledby="trust-heading" ref={sectionRef}>
-      <div className="section-overline" data-reveal>
-        <span className="index-mark"><span className="index-mark__cross">+</span> KEL / COMPANY PROFILE</span>
-        <span className="overline-right">03 / VERIFIED EXPERIENCE</span>
-      </div>
       <div className="trust-intro">
         <h2 id="trust-heading" className="trust-heading" data-reveal>
           Engineering<br />since <em>1983.</em>
@@ -55,7 +51,6 @@ export default function TrustStrip() {
         {principles.map((principle, index) => (
           <article className="principle" key={principle.number} data-reveal style={{ '--stagger': `${index * 100}ms` }}>
             <div className="principle-upper">
-              <span className="principle-number">/{principle.number}</span>
               <PrecisionMark index={index} />
             </div>
             <h3>{principle.word}<span className="principle-stop">.</span></h3>
@@ -64,11 +59,6 @@ export default function TrustStrip() {
             <span className="principle-rule" aria-hidden="true" />
           </article>
         ))}
-      </div>
-      <div className="trust-footer" data-reveal>
-        <span>FACTS / OFFICIAL COMPANY PROFILE</span>
-        <span className="trust-footer-line" aria-hidden="true" />
-        <span>KEL / 2026</span>
       </div>
     </section>
   )

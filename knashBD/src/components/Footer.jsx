@@ -22,7 +22,6 @@ export default function Footer() {
   return (
     <footer className="knash-footer" id="footer" ref={sectionRef} aria-label="Knash Engineers Limited footer">
       <div className="footer-opening" data-reveal>
-        <div className="footer-opening-label"><span className="footer-dot" /> ESTABLISHED 1983 / BANGLADESH</div>
         <p>Engineering a<br /><em>sustainable tomorrow.</em></p>
         <a href="#contact" className="footer-contact-arrow" aria-label="Get a solar consultation">
           <span aria-hidden="true">↗</span>
@@ -59,7 +58,7 @@ export default function Footer() {
 
       <div className="footer-bottom">
         <span>© {year} KNASH ENGINEERS LIMITED. ALL RIGHTS RESERVED.</span>
-        <span>PROJECT PHOTOS: KEL-SUPPLIED · HERO AND PROCESS VISUALS: ILLUSTRATIVE.</span>
+        <span>Project photos supplied by KEL. Other visuals are illustrative.</span>
         <a href="#home">BACK TO TOP <span aria-hidden="true">↑</span></a>
       </div>
     </footer>

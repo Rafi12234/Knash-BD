@@ -61,7 +61,6 @@ function GalleryModal({ viewer, onClose, onMove, onSelect, dialogRef, closeRef }
       >
         <div className="project-lightbox__topbar">
           <div className="project-lightbox__identity">
-            <span className="project-lightbox__eyebrow">KEL / DOCUMENTED INSTALLATION / {project.number}</span>
             <h3 id="project-lightbox-heading">{project.short} <span>/ {project.tab}</span></h3>
           </div>
           <button type="button" className="project-lightbox__close" ref={closeRef} onClick={onClose} aria-label="Close project photo viewer">
@@ -169,16 +168,11 @@ export default function Projects() {
 
   return (
     <section id="projects" className="projects-section" aria-labelledby="projects-heading" ref={sectionRef}>
-      <div className="section-overline projects-overline" data-reveal>
-        <span className="index-mark"><span className="index-mark__cross">+</span> SELECTED EXPERIENCE / ORIGINAL SITE PHOTOGRAPHS</span>
-        <span className="overline-right">08 / COMPLETED SOLAR INSTALLATIONS</span>
-      </div>
       <div className="projects-intro" data-reveal>
         <h2 id="projects-heading">Engineering<br /><em>in practice.</em></h2>
         <div className="projects-intro-aside">
           <span className="projects-intro-line" aria-hidden="true" />
           <p>Two commissioned solar installations, documented through original site photographs. Choose a project to explore its details and open the full photo collection.</p>
-          <span className="projects-select-label">EXPLORE A PROJECT <span aria-hidden="true">↘</span></span>
         </div>
       </div>
       <div className="projects-accordion" data-reveal aria-label="Choose between the Munshiganj and Feni completed installations">
@@ -204,7 +198,6 @@ export default function Projects() {
               >
                 <img className="projects-pane-image" style={{ objectPosition: project.imagePosition }} src={project.image} alt="" loading="lazy" decoding="async" />
                 <span className="projects-pane-shade" aria-hidden="true" />
-                <span className="projects-pane-top" aria-hidden="true"><span>KEL / PROJECT {project.number}</span><span>+</span></span>
                 <span className="projects-pane-headline" aria-hidden="true">{project.headline}</span>
                 <span className="projects-pane-bottom" aria-hidden="true">
                   <span className="projects-pane-name">{selected ? project.short : project.tab}<span>↗</span></span>
@@ -214,7 +207,6 @@ export default function Projects() {
               </button>
               {selected && (
                 <div className="projects-photo-peek" role="group" aria-label={`${project.short} photo previews`}>
-                  <span className="projects-photo-peek__label">ON SITE / PHOTO RECORD</span>
                   <div className="projects-photo-peek__row">
                     {project.photos.slice(0, 3).map((photo, photoIndex) => (
                       <button key={photo.src} type="button" className="projects-photo-peek__tile"
@@ -235,8 +227,6 @@ export default function Projects() {
         })}
       </div>
       <div className="projects-endnote" data-reveal>
-        <span>ORIGINAL PHOTOGRAPHS / INSTALLED SYSTEMS / MUNSHIGANJ & FENI</span>
-        <span className="projects-endnote-line" aria-hidden="true" />
         <a href="#stories">MORE ABOUT KEL’S WORK <span aria-hidden="true">↗</span></a>
       </div>
       <p className="visually-hidden" aria-live="polite" aria-atomic="true">Showing {projects[active].short}: {projects[active].description}</p>

@@ -73,15 +73,14 @@ export default function Navbar() {
       </a>
 
       <nav className={`site-nav ${menuOpen ? 'site-nav--open' : ''}`} id="site-navigation" aria-label="Main navigation">
-        {links.map(({ label, href }, index) => (
+        {links.map(({ label, href }) => (
           <a key={href} href={href} aria-current={activeSection === href.slice(1) ? 'location' : undefined} onClick={() => setMenuOpen(false)}>
-            <span className="nav-index">0{index + 1}</span>{label}
+            {label}
           </a>
         ))}
       </nav>
 
       <div className="header-actions">
-        <span className="header-location"><span className="live-dot" />Designed in Bangladesh</span>
         <a className="header-cta" href="#contact" onClick={() => setMenuOpen(false)}>Get a quote <ArrowIcon diagonal /></a>
         <button className={`menu-toggle ${menuOpen ? 'menu-toggle--open' : ''}`} type="button" aria-expanded={menuOpen} aria-controls="site-navigation" aria-label={menuOpen ? 'Close menu' : 'Open menu'} onClick={() => setMenuOpen((open) => !open)}>
           <span /><span />

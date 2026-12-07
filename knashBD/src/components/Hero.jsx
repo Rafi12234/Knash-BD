@@ -67,13 +67,8 @@ export default function Hero() {
       </div>
 
       <div className="hero-inner">
-        <div className="hero-overline" aria-hidden="true">
-          <span className="hero-overline-left"><span className="hero-crosshair">✳</span> KNASH ENGINEERS LIMITED / SOLAR PERSPECTIVES</span>
-          <span className="hero-overline-right">ANOTHER WAY FORWARD — 001</span>
-        </div>
 
         <div className="hero-content">
-          <div className="hero-eyebrow"><span className="eyebrow-rule" /> ESTABLISHED 1983 / ENGINEERING ACROSS BANGLADESH</div>
           <h1 className="hero-heading" id="hero-title">
             <span className="hero-line-mask"><span className="hero-line hero-line--first">Engineering a</span></span>
             <span className="hero-line-mask"><span className="hero-line hero-line--second"><em>Sustainable</em> Tomorrow.</span></span>
@@ -89,10 +84,8 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="hero-edge-label" aria-hidden="true">KEL / EST. 1983</div>
 
-        <div className="hero-bottom-rail">
-          <span className="hero-rail-index">01 <span className="hero-rail-slash">/</span> HERO VISUALISATION · REAL PROJECTS BELOW</span>
+        {!reducedMotion && !filmFailed && <div className="hero-bottom-rail">
           <button
             type="button"
             className="hero-motion-button"
@@ -104,10 +97,8 @@ export default function Hero() {
             aria-label={isPaused ? 'Play background video' : 'Pause background video'}
           >
             <span className="hero-motion-icon" aria-hidden="true">{isPaused ? '▶' : 'Ⅱ'}</span>
-            <span>{reducedMotion ? 'REDUCED MOTION' : filmFailed ? 'STILL FRAME' : isPaused ? 'PLAY FILM' : 'PAUSE FILM'}</span>
           </button>
-          <a href="#approach" className="hero-scroll-link">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a>
-        </div>
+        </div>}
       </div>
     </section>
   )

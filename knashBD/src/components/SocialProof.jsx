@@ -37,15 +37,10 @@ export default function SocialProof() {
   const move=(dir)=>setActive(v=>(v+dir+stories.length)%stories.length)
   return (
     <section id="stories" className="proof-section" aria-labelledby="proof-heading" ref={sectionRef}>
-      <div className="section-overline proof-overline" data-reveal>
-        <span className="index-mark"><span className="index-mark__cross">+</span> OUR DOCUMENTED WORK</span>
-        <span className="overline-right">09 / SELECTED ASSIGNMENTS & INSTITUTIONS</span>
-      </div>
       <div className="proof-intro" data-reveal>
         <h2 id="proof-heading">Experience<br />with a <em>record.</em></h2>
         <div className="proof-intro-aside">
           <span className="proof-aside-rule" aria-hidden="true" />
-          <span className="proof-eyebrow">PROJECT SCOPE / YEAR / LOCATION</span>
           <p>A selection of KEL’s published solar assignments, including commissioned installations and clearly identified feasibility studies.</p>
         </div>
       </div>
@@ -57,11 +52,8 @@ export default function SocialProof() {
             className={`proof-picture-img ${active===index?'proof-picture-img--active':''}`} aria-hidden={active!==index} />)}
           <span className="proof-picture-shade" aria-hidden="true" />
           <div className="proof-picture-corners" aria-hidden="true"/>
-          <div className="proof-picture-top" aria-hidden="true"><span>KEL / COMPANY PROFILE</span><span>{current.number} — 04</span></div>
-          <div className="proof-picture-bottom" aria-hidden="true"><span>{current.footing}</span><span>↗</span></div>
         </div>
         <div className="proof-narrative">
-          <div className="proof-narrative-upper"><span>DOCUMENTED PROJECT SCOPE / NOT A TESTIMONIAL</span><span className="proof-star" aria-hidden="true">✳</span></div>
           <div className="proof-narrative-content" key={current.id} aria-live="polite" aria-atomic="true">
             <span className="proof-narrative-category">{current.category}</span>
             <h3>{current.title}</h3>
@@ -82,20 +74,20 @@ export default function SocialProof() {
         </div>
       </div>
       <div className="proof-client-rail" data-reveal>
-        <div className="proof-rail-meta"><span className="proof-rail-dash"/> INSTITUTIONS SERVED / COMPANY PROFILE</div>
+        <div className="proof-rail-meta">Institutions served</div>
         <div className="proof-logo-viewport" aria-label="Institutions listed in the KEL company profile">
           <div className="proof-logo-track">
             {[0,1].map(copy=><div className="proof-logo-set" key={copy} aria-hidden={copy===1}>
               {institutions.map(item=><div className="proof-demo-brand" key={item.name} role="group" aria-label={item.name}>
                 <span className="proof-demo-icon" aria-hidden="true"><span className="proof-demo-monogram">{item.abbr}</span></span>
-                <span className="proof-demo-brand-copy"><span className="proof-demo-wordmark">{item.name}</span><span className="proof-demo-origin">INSTITUTION LISTED IN KEL PROFILE</span></span>
+                <span className="proof-demo-brand-copy"><span className="proof-demo-wordmark">{item.name}</span></span>
               </div>)}
             </div>)}
           </div>
         </div>
         <p className="proof-verification-note">The five organisations above are identified as institutions served in KEL's company profile. These are text references, not endorsements, testimonials or authorized third-party logos.</p>
       </div>
-      <div className="proof-endnote" data-reveal><span>PROFILE DOCUMENTED / NOVEMBER 2026</span><a href="#projects">VIEW THE SOLAR PORTFOLIO <span aria-hidden="true">↗</span></a></div>
+      <div className="proof-endnote" data-reveal><a href="#projects">VIEW THE SOLAR PORTFOLIO <span aria-hidden="true">↗</span></a></div>
     </section>
   )
 }

@@ -105,10 +105,6 @@ export default function About() {
       <div className="about-cinematic__shade" aria-hidden="true" />
 
       <div className="about-cinematic__content">
-        <div className="about-cinematic__top about-cinematic__enter" style={{ '--about-delay': '70ms' }}>
-          <span className="about-cinematic__label">KNASH ENGINEERS LIMITED <span aria-hidden="true">/</span> ABOUT US</span>
-          <span className="about-cinematic__top-right"><span className="about-cinematic__top-rule" aria-hidden="true" /> ENGINEERING IN BANGLADESH SINCE 1983</span>
-        </div>
 
         <div className="about-cinematic__body">
           <div className="about-cinematic__title-block">
@@ -119,7 +115,6 @@ export default function About() {
           </div>
 
           <div className="about-cinematic__story" id="about-story">
-            <span className="about-cinematic__eyebrow about-cinematic__enter" style={{ '--about-delay': '310ms' }}>ABOUT KNASH ENGINEERS LIMITED</span>
             <h3 className="about-cinematic__enter" style={{ '--about-delay': '370ms' }}>From concept <em>to commissioning.</em></h3>
             <p className="about-cinematic__enter" style={{ '--about-delay': '465ms' }}>
               Established in Dhaka in 1983, KEL provides construction-engineering services from conceptualisation to detailed planning, design and supervision. Its multidisciplinary team works in power, energy, civil and architectural engineering, informed by local regulations and site conditions.
@@ -135,16 +130,6 @@ export default function About() {
           </div>
         </div>
 
-        <div className="about-cinematic__footer about-cinematic__enter" style={{ '--about-delay': '690ms' }}>
-          <a href="#about-story" className="about-cinematic__story-link" aria-label="Read our story">
-            <span className="about-cinematic__story-arrow" aria-hidden="true">↗</span>
-            <span>OUR STORY</span>
-          </a>
-          <div className="about-cinematic__progress" aria-label="Three areas of focus">
-            <span>01 <span className="about-cinematic__progress-slash">/</span> 03</span>
-            <span className="about-cinematic__progress-track" aria-hidden="true"><span /></span>
-          </div>
-        </div>
       </div>
     </section>
   )

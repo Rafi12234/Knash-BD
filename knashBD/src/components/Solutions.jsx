@@ -3,9 +3,9 @@ import useReveal from './useReveal'
 
 // Selected documented solar work; feasibility capacities are not built capacity.
 const applications = [
-  {id:'residential',index:'01',title:'Rooftop solar',subtitle:'25 kWp · Munshiganj',details:'On-grid rooftop project covering feasibility, drawings, design, cost estimation, supply, installation, testing and commissioning.',caption:'CONCEPT VISUAL / DOCUMENTED ROOFTOP SCOPE',image:'/media/solar-residential.webp',imageAlt:'Conceptual visualisation of rooftop solar; not the Munshiganj installation'},
-  {id:'commercial',index:'02',title:'Institutional',subtitle:'5,000 kWp · BMA study',details:'Rooftop solar feasibility study for Bangladesh Military Academy. The quoted capacity is for the study, not an installed system.',caption:'CONCEPT VISUAL / BMA FEASIBILITY STUDY',image:'/media/solar-commercial.webp',imageAlt:'Conceptual visualisation of institutional solar; not the BMA site'},
-  {id:'ground',index:'03',title:'Ground-mount',subtitle:'10 MWp & 2 MWp · Studies',details:'Feasibility studies for two land-based solar plants in Munshiganj. KEL does not present these studies as commissioned plants.',caption:'CONCEPT VISUAL / LAND-BASED SOLAR STUDIES',image:'/media/solar-ground-mount.webp',imageAlt:'Conceptual visualisation of ground-mounted solar; not a completed plant'},
+  {id:'residential',index:'01',title:'Rooftop solar',subtitle:'25 kWp · Munshiganj',details:'On-grid rooftop project covering feasibility, drawings, design, cost estimation, supply, installation, testing and commissioning.',image:'/media/solar-residential.webp',imageAlt:'Conceptual visualisation of rooftop solar; not the Munshiganj installation'},
+  {id:'commercial',index:'02',title:'Institutional',subtitle:'5,000 kWp · BMA study',details:'Rooftop solar feasibility study for Bangladesh Military Academy. The quoted capacity is for the study, not an installed system.',image:'/media/solar-commercial.webp',imageAlt:'Conceptual visualisation of institutional solar; not the BMA site'},
+  {id:'ground',index:'03',title:'Ground-mount',subtitle:'10 MWp & 2 MWp · Studies',details:'Feasibility studies for two land-based solar plants in Munshiganj. KEL does not present these studies as commissioned plants.',image:'/media/solar-ground-mount.webp',imageAlt:'Conceptual visualisation of ground-mounted solar; not a completed plant'},
 ]
 
 export default function Solutions() {
@@ -15,10 +15,6 @@ export default function Solutions() {
 
   return (
     <section className="solutions-section" id="solutions" aria-labelledby="solutions-heading" ref={sectionRef}>
-      <div className="section-overline" data-reveal>
-        <span className="index-mark"><span className="index-mark__cross">+</span> SOLAR PROJECT EXPERIENCE</span>
-        <span className="overline-right">05 / FORM MEETS FUNCTION</span>
-      </div>
 
       <div className="solutions-intro" data-reveal>
         <h2 id="solutions-heading">Engineering<br /><em>solar futures.</em></h2>
@@ -27,7 +23,7 @@ export default function Solutions() {
 
       <div className="solutions-workspace">
         <div className="solutions-selector" data-reveal aria-label="Solar applications">
-          <p className="solutions-selector-label">CHOOSE AN APPLICATION <span aria-hidden="true">↘</span></p>
+          <p className="solutions-selector-label">Solar applications</p>
           {applications.map((item) => (
             <button
               key={item.id}
@@ -37,12 +33,10 @@ export default function Solutions() {
               aria-pressed={active === item.id}
               aria-controls="solution-description"
             >
-              <span className="solution-option-number">/{item.index}</span>
               <span className="solution-option-title">{item.title}</span>
               <span className="solution-option-arrow" aria-hidden="true">↗</span>
             </button>
           ))}
-          <div className="solutions-selector-foot">SELECTION / {selected.index} OF 03</div>
         </div>
 
         <figure className="solutions-figure solutions-figure--photographic" data-reveal>
@@ -61,8 +55,6 @@ export default function Solutions() {
               />
             ))}
             <span className="solutions-photo-shade" aria-hidden="true" />
-            <span className="solutions-photo-topline" aria-hidden="true">KN / {selected.index} — SOLAR APPLICATIONS</span>
-            <span className="solutions-photo-index" aria-hidden="true">{selected.index} / 03</span>
           </div>
           <figcaption className="solutions-caption solutions-caption--immersive" id="solution-description">
             {applications.map((item) => {
@@ -74,8 +66,7 @@ export default function Solutions() {
                   aria-hidden={!isActive}
                 >
                   <div className="solutions-overlay-meta">
-                    <span>{item.caption}</span>
-                    <span>FIG. {item.index} / 03</span>
+                    <span>Illustrative image</span>
                   </div>
                   <h3>{item.subtitle}</h3>
                   <p>{item.details}</p>
@@ -91,7 +82,6 @@ export default function Solutions() {
         </figure>
       </div>
       <div className="solutions-endnote" data-reveal>
-        <span>PROJECT DETAILS FROM KEL PROFILE · IMAGES ARE ILLUSTRATIVE</span>
         <a href="#benefits">WHY CONSIDER SOLAR? <span aria-hidden="true">↗</span></a>
       </div>
     </section>

@@ -23,6 +23,7 @@ import './contact-footer.css'
 import './kel-branding.css'
 import './company-profile.css'
 import './why-solar.css'
+import './content-cleanup.css'
 
 function App() {
   return (
