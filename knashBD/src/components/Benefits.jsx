@@ -38,9 +38,6 @@ export default function Benefits() {
           decoding="async"
         />
         <span className="why-solar__visual-shade" aria-hidden="true" />
-        <figcaption className="why-solar__visual-note">
-          <span>Illustrative image</span>
-        </figcaption>
       </figure>
 
       <div className="why-solar__reasons" role="list" aria-label="Reasons to consider solar">
@@ -52,9 +49,6 @@ export default function Benefits() {
         ))}
       </div>
 
-      <div className="why-solar__endnote" data-reveal>
-        <a href="#process">HOW KEL WORKS <span aria-hidden="true">↗</span></a>
-      </div>
     </section>
   )
 }

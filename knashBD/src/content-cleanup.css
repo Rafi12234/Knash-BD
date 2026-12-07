@@ -1,32 +1,126 @@
-/* Keep the layout balanced after removing decorative editorial labels. */
-.hero-bottom-rail {
-  display: flex;
-  justify-content: flex-end;
-  border-top: 0;
-  padding-top: 0;
-}
-.hero-bottom-rail .hero-motion-button {
-  display: inline-flex;
-  padding: 6px;
-}
+/* Clean section layouts and content-driven responsive typography.
+   Loaded last to supersede the earlier editorial-layout breakpoints. */
+.hero-track { height: auto; min-height: max(650px, 100svh); }
+.hero-inner { height: auto; min-height: inherit; }
+.hero-content { min-width: 0; }
+.hero-heading { line-height: 1; overflow-wrap: anywhere; }
+.hero-line-mask { padding-block: .12em; margin-block: -.12em; }
+.hero-line { width: auto; }
+.hero-action-primary, .hero-action-secondary { white-space: normal; max-width: 100%; }
+.hero-bottom-rail { display: flex; justify-content: flex-end; border-top: 0; padding-top: 0; }
+.hero-bottom-rail .hero-motion-button { display: inline-flex; padding: 6px; }
 .principle-upper { justify-content: flex-end; }
 .solution-option { grid-template-columns: minmax(0, 1fr) 28px; }
-.solutions-selector-label { font-size: 13px; letter-spacing: 0; }
-.solutions-overlay-meta span:last-child { white-space: normal; }
 .why-solar__reason h3 { margin-top: 0; }
-.why-solar__visual-note { justify-content: flex-end; }
-.kn-work__narrative { grid-template-columns: minmax(0, 1fr) auto; }
-.kn-work__narrative-label { display: block; white-space: normal; text-align: right; }
+.kn-work__narrative { display: block; }
 .proof-narrative-content { padding-top: 0; }
 .consult-form-side h3 { margin-top: 0; }
-.solutions-endnote, .why-solar__endnote, .projects-endnote, .proof-endnote {
-  justify-content: flex-end;
+.trust-intro, .solutions-intro, .why-solar__intro, .projects-intro, .proof-intro, .consult-layout { padding-top: 0; }
+
+/* Allow actual content to wrap rather than disappear behind clipped backgrounds. */
+.about-cinematic__body { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 3vw, 54px); }
+.about-cinematic__title-block { padding-left: 0; container-type: inline-size; }
+.about-cinematic__title { font-size: clamp(80px, 12vw, 240px); line-height: .86; }
+.about-cinematic__line { padding-block: .1em; margin-block: -.1em; }
+.about-cinematic__word { width: auto; }
+.about-cinematic__story { min-width: 0; container-type: inline-size; }
+.about-cinematic__story h3 { font-size: clamp(30px, 3.5vw, 58px); white-space: normal; line-height: 1.12; }
+.about-cinematic__story h3 em { display: block; }
+.about-cinematic__values { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.about-cinematic__value { flex-wrap: wrap; gap: 8px; padding-inline: 10px; }
+.about-cinematic__value span { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
+.consult-story { container-type: inline-size; }
+.consult-story h2 { font-size: clamp(38px, 6.4vw, 112px); line-height: 1.04; }
+@supports (font-size: 1cqi) {
+  .about-cinematic__title { font-size: clamp(64px, 36cqi, 240px); }
+  .about-cinematic__story h3 { font-size: clamp(27px, 10cqi, 60px); }
+  .consult-story h2 { font-size: clamp(34px, 14cqi, 125px); }
 }
-.trust-intro, .solutions-intro, .why-solar__intro, .projects-intro, .proof-intro {
-  padding-top: 0;
+.trust-heading, .solutions-intro h2, .why-solar__intro h2, .projects-intro h2,
+.proof-intro h2, .proof-narrative h3, .consult-story h2, .consult-form-side h3,
+.kn-work__hero h2, .footer-opening p, .solution-option-title,
+.solutions-overlay-panel h3, .projects-pane-headline, .projects-pane-name,
+.project-lightbox__identity h3 { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+.solutions-intro > *, .why-solar__intro > *, .trust-intro > *, .proof-intro > *, .projects-intro > *,
+.footer-middle > *, .footer-opening > *, .consult-fields > * { min-width: 0; }
+.consult-project-types { min-width: 0; }
+.consult-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.consult-field input, .consult-field textarea { min-width: 0; max-width: 100%; }
+.consult-submit { min-width: min(244px, 100%); max-width: 100%; }
+.footer-small-brand .footer-brand-legal { white-space: normal; overflow-wrap: anywhere; }
+.footer-opening p { line-height: 1.08; }
+.kn-work__card-copy strong { overflow-wrap: anywhere; }
+.projects-pane-name { white-space: normal; }
+.project-lightbox__thumbnails { flex-wrap: wrap; }
+.project-lightbox__figure figcaption { flex-wrap: wrap; }
+
+@media (max-width: 1100px) {
+  .about-cinematic__body { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  .about-cinematic__content { padding: 110px clamp(22px, 4.7vw, 54px) 45px; }
+  .about-cinematic__title { font-size: clamp(78px, 18vw, 180px); }
+  .about-cinematic__story { border-left: 0; border-top: 1px solid rgba(255,255,255,.55); padding: 28px 0 0; }
+  .about-cinematic__story h3 { font-size: clamp(32px, 5.6vw, 60px); }
+  .about-cinematic__story h3 em { display: inline; }
+  .kn-work__cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kn-work__card { aspect-ratio: 1.45; }
+  .kn-work__card-copy strong { font-size: clamp(20px, 2.7vw, 30px); }
 }
-.consult-layout { padding-top: 0; }
+@media (max-width: 920px) {
+  .about-cinematic { min-height: 100svh; }
+  .about-cinematic__body { padding-block: 20px; align-content: center; }
+  .trust-intro, .solutions-intro, .why-solar__intro, .projects-intro, .proof-intro { gap: 24px; }
+}
+@media (max-width: 820px) {
+  /* Mobile project cards grow with the description instead of clipping
+     fixed-height, absolutely positioned copy beneath the gallery. */
+  .projects-accordion { height: auto; min-height: 0; flex-direction: column; }
+  .projects-pane, .projects-pane--active { flex: none; min-height: 0; }
+  .projects-pane-surface { position: relative; height: auto; min-height: 110px; padding: 22px; display: flex; align-items: flex-end; }
+  .projects-pane--active .projects-pane-surface { min-height: 380px; flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 20px; padding: 28px 22px; }
+  .projects-pane-headline { display: none; }
+  .projects-pane--active .projects-pane-headline { position: relative; display: block; inset: auto; max-width: 100%; font-size: clamp(30px, 6vw, 58px); }
+  .projects-pane-bottom, .projects-pane--active .projects-pane-bottom { position: relative; inset: auto; width: 100%; overflow: visible; }
+  .projects-pane--active .projects-pane-description, .projects-pane--active .projects-pane-category { max-height: none; overflow: visible; }
+  .projects-pane--active .projects-pane-description { font-size: 13px; }
+  .projects-photo-peek { position: relative; inset: auto; padding: 12px; border: 0; box-shadow: none; }
+  .projects-photo-peek__row { justify-content: flex-start; flex-wrap: wrap; }
+  .projects-photo-peek__tile { flex: 1 1 45px; min-width: 0; }
+  .projects-photo-peek__all { flex: 1 1 80px; min-width: 0; }
+  .projects-photo-peek__all strong { white-space: normal; }
+}
 @media (max-width: 700px) {
+  .hero-track { min-height: max(580px, 100svh); }
+  .hero-inner { padding: 104px 22px 22px; }
+  .hero-heading { font-size: clamp(32px, 8.5vw, 58px); }
   .solution-option { grid-template-columns: minmax(0, 1fr) 25px; }
-  .kn-work__narrative-label { margin-top: 10px; text-align: left; }
+  .about-cinematic__title { font-size: clamp(72px, 22vw, 150px); }
+  .about-cinematic__story h3 { font-size: clamp(30px, 7vw, 46px); }
+  .about-cinematic__story h3 em { display: block; }
+  .about-cinematic__value { flex-direction: column; align-items: flex-start; padding-inline: 8px; }
+  .about-cinematic__value span { font-size: 10px; }
+  .trust-heading, .solutions-intro h2, .why-solar__intro h2, .projects-intro h2, .proof-intro h2 {
+    font-size: clamp(37px, 10.5vw, 70px); line-height: 1;
+  }
+  .consult-story h2 { font-size: clamp(36px, 10vw, 67px); }
+  .consult-form-side h3 { font-size: clamp(34px, 9vw, 60px); }
+  .proof-narrative h3 { font-size: clamp(33px, 8vw, 54px); }
+  .footer-opening p { font-size: clamp(30px, 8vw, 58px); }
+  .footer-opening { gap: 14px; }
+  .consult-fields { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 560px) {
+  /* Keep the selected solution's text in normal flow on small screens. */
+  .solutions-figure--photographic .solutions-image-frame { min-height: 0; aspect-ratio: 1.15; }
+  .solutions-figure--photographic .solutions-caption--immersive { position: relative; inset: auto; background: #173b2c; }
+  .solutions-overlay-panel { padding: 22px; }
+  .solutions-overlay-panel:not(.solutions-overlay-panel--active) { display: none; }
+  .solutions-overlay-panel p { font-size: 13px; line-height: 1.65; }
+  .kn-work__cards { grid-template-columns: minmax(0, 1fr); }
+  .kn-work__card { aspect-ratio: 1.8; }
+  .kn-work__card-copy strong { font-size: clamp(20px, 6vw, 26px); }
+  .kn-work__hero h2 { font-size: clamp(32px, 8.5vw, 50px); }
+  .footer-opening { grid-template-columns: minmax(0, 1fr) auto; }
+  .footer-contact-arrow { width: 48px; height: 48px; font-size: 28px; }
+  .consult-story-bottom { grid-template-columns: minmax(0, 1fr); margin-top: 30px; }
+  .consult-orbit { display: none; }
 }

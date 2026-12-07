@@ -4,10 +4,10 @@ import useReveal from './useReveal'
 // Actual KEL capabilities, presented using previously generated conceptual visuals.
 // These images do not depict completed KEL projects.
 const steps = [
-  {number:'01',title:'Feasibility',label:'SURVEY / SITE STUDY',description:'Site studies and feasibility assessment identify requirements, constraints and possible system configurations.',image:'/media/how-work-consultation.webp',alt:'Conceptual illustration of solar feasibility and consultation',icon:'conversation'},
-  {number:'02',title:'Design',label:'DRAWINGS / COST ESTIMATE',description:'Drawings, engineering design, technical specifications and cost estimates guide planning before installation.',image:'/media/how-work-assessment.webp',alt:'Conceptual illustration of solar site planning and engineering design',icon:'survey'},
-  {number:'03',title:'Installation',label:'SUPPLY / INSTALL',description:'Where within the project contract, KEL supplies and installs solar equipment to the developed system plan.',image:'/media/how-work-installation.webp',alt:'Conceptual illustration of technicians installing a rooftop solar system',icon:'tools'},
-  {number:'04',title:'Commissioning',label:'TEST / COMMISSION',description:'Testing and commissioning complete the system work, as documented for rooftop systems in Munshiganj and Feni.',image:'/media/how-work-activation.webp',alt:'Conceptual illustration of electrical equipment commissioning',icon:'power'},
+  {number:'01',title:'Feasibility',description:'Site studies and feasibility assessment identify requirements, constraints and possible system configurations.',image:'/media/how-work-consultation.webp',alt:'Conceptual illustration of solar feasibility and consultation',icon:'conversation'},
+  {number:'02',title:'Design',description:'Drawings, engineering design, technical specifications and cost estimates guide planning before installation.',image:'/media/how-work-assessment.webp',alt:'Conceptual illustration of solar site planning and engineering design',icon:'survey'},
+  {number:'03',title:'Installation',description:'Where within the project contract, KEL supplies and installs solar equipment to the developed system plan.',image:'/media/how-work-installation.webp',alt:'Conceptual illustration of technicians installing a rooftop solar system',icon:'tools'},
+  {number:'04',title:'Commissioning',description:'Testing and commissioning complete the system work, as documented for rooftop systems in Munshiganj and Feni.',image:'/media/how-work-activation.webp',alt:'Conceptual illustration of electrical equipment commissioning',icon:'power'},
 ]
 
 function StageIcon({ type }) {
@@ -90,7 +90,6 @@ export default function Process() {
                   <span className="kn-work__card-divider" aria-hidden="true" />
                   <span className="kn-work__card-copy">
                     <strong>{step.title}</strong>
-                    <span>{step.label}</span>
                   </span>
                   <span className="kn-work__card-arrow" aria-hidden="true">↗</span>
                 </span>
@@ -99,7 +98,6 @@ export default function Process() {
           </div>
           <div className="kn-work__narrative" aria-live="polite" aria-atomic="true">
             <p className="kn-work__narrative-copy" key={selected.number}>{selected.description}</p>
-            <span className="kn-work__narrative-label">Illustrative images</span>
           </div>
         </div>
       </div>

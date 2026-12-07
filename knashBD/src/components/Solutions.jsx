@@ -23,7 +23,6 @@ export default function Solutions() {
 
       <div className="solutions-workspace">
         <div className="solutions-selector" data-reveal aria-label="Solar applications">
-          <p className="solutions-selector-label">Solar applications</p>
           {applications.map((item) => (
             <button
               key={item.id}
@@ -65,9 +64,6 @@ export default function Solutions() {
                   className={`solutions-overlay-panel ${isActive ? 'solutions-overlay-panel--active' : ''}`}
                   aria-hidden={!isActive}
                 >
-                  <div className="solutions-overlay-meta">
-                    <span>Illustrative image</span>
-                  </div>
                   <h3>{item.subtitle}</h3>
                   <p>{item.details}</p>
                   <span className="solutions-overlay-accent" aria-hidden="true" />
@@ -80,9 +76,6 @@ export default function Solutions() {
             Images are conceptual illustrations, not photographs of KEL project sites.
           </span>
         </figure>
-      </div>
-      <div className="solutions-endnote" data-reveal>
-        <a href="#benefits">WHY CONSIDER SOLAR? <span aria-hidden="true">↗</span></a>
       </div>
     </section>
   )

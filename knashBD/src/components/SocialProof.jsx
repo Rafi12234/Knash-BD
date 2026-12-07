@@ -85,9 +85,8 @@ export default function SocialProof() {
             </div>)}
           </div>
         </div>
-        <p className="proof-verification-note">The five organisations above are identified as institutions served in KEL's company profile. These are text references, not endorsements, testimonials or authorized third-party logos.</p>
+        <p className="proof-verification-note">Institutions listed in KEL’s company profile; not endorsements.</p>
       </div>
-      <div className="proof-endnote" data-reveal><a href="#projects">VIEW THE SOLAR PORTFOLIO <span aria-hidden="true">↗</span></a></div>
     </section>
   )
 }

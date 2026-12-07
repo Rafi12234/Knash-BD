@@ -212,7 +212,6 @@ export default function Projects() {
                       <button key={photo.src} type="button" className="projects-photo-peek__tile"
                         onClick={event => openGallery(index, photoIndex, event)} aria-label={`Open ${project.short} photo ${photoIndex + 1}: ${photo.title}`}>
                         <img src={photo.src} alt="" loading="lazy" decoding="async" />
-                        <span>{formatIndex(photoIndex)}</span>
                       </button>
                     ))}
                     <button type="button" className="projects-photo-peek__all" onClick={event => openGallery(index, 0, event)}>
@@ -225,9 +224,6 @@ export default function Projects() {
             </article>
           )
         })}
-      </div>
-      <div className="projects-endnote" data-reveal>
-        <a href="#stories">MORE ABOUT KEL’S WORK <span aria-hidden="true">↗</span></a>
       </div>
       <p className="visually-hidden" aria-live="polite" aria-atomic="true">Showing {projects[active].short}: {projects[active].description}</p>
       {viewer && (
