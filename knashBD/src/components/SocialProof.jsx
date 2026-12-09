@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import useReveal from './useReveal'
-import { institutions } from '../data/companyProfile'
+import { suppliedClients, companyAsset } from '../data/companyContent'
 
 const stories = [
   {id:'muns',number:'01',category:'MUNSHIGANJ / 25 kWp / INSTALLED',title:'A rooftop system, commissioned.',description:'On-grid rooftop solar including feasibility, drawing, design, cost estimation, supply, installation, testing and commissioning.',image:'/media/kel-munshiganj-rooftop.webp',alt:'Original Munshiganj rooftop installation photograph in KEL company profile',footing:'25 kWp / ROOFTOP'},
@@ -74,18 +74,18 @@ export default function SocialProof() {
         </div>
       </div>
       <div className="proof-client-rail" data-reveal>
-        <div className="proof-rail-meta">Institutions served</div>
-        <div className="proof-logo-viewport" aria-label="Institutions listed in the KEL company profile">
+        <div className="proof-rail-meta">Clients & institutions</div>
+        <div className="proof-logo-viewport" aria-label="Organizations identified in KEL’s supplied materials">
           <div className="proof-logo-track">
             {[0,1].map(copy=><div className="proof-logo-set" key={copy} aria-hidden={copy===1}>
-              {institutions.map(item=><div className="proof-demo-brand" key={item.name} role="group" aria-label={item.name}>
-                <span className="proof-demo-icon" aria-hidden="true"><span className="proof-demo-monogram">{item.abbr}</span></span>
+              {suppliedClients.map(item=><div className="proof-demo-brand" key={item.name} role="group" aria-label={item.name}>
+                {companyAsset(item.logo) && <img className="client-mark-image" src={companyAsset(item.logo)} alt="" loading="lazy" decoding="async" />}
                 <span className="proof-demo-brand-copy"><span className="proof-demo-wordmark">{item.name}</span></span>
               </div>)}
             </div>)}
           </div>
         </div>
-        <p className="proof-verification-note">Institutions listed in KEL’s company profile; not endorsements.</p>
+        <p className="proof-verification-note">Organizations identified in KEL’s supplied materials; not endorsements.</p>
       </div>
     </section>
   )

@@ -9,6 +9,9 @@ import Projects from './components/Projects'
 import SocialProof from './components/SocialProof'
 import Consultation from './components/Consultation'
 import Footer from './components/Footer'
+import CompanyDetails from './components/CompanyDetails'
+import Services from './components/Services'
+import CompanyRecord from './components/CompanyRecord'
 import './App.css'
 import './sections.css'
 import './phase4.css'
@@ -24,6 +27,7 @@ import './kel-branding.css'
 import './company-profile.css'
 import './why-solar.css'
 import './content-cleanup.css'
+import './company-content.css'
 
 function App() {
   return (
@@ -34,10 +38,13 @@ function App() {
         <Hero />
         <TrustStrip />
         <About />
+        <CompanyDetails />
         <Solutions />
+        <Services />
         <Benefits />
         <Process />
         <Projects />
+        <CompanyRecord />
         <SocialProof />
         <Consultation />
       </main>

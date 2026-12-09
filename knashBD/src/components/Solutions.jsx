@@ -1,11 +1,13 @@
 import { useState } from 'react'
 import useReveal from './useReveal'
+import { rooftopServices, groundServices } from '../data/companyContent'
 
 // Selected documented solar work; feasibility capacities are not built capacity.
 const applications = [
-  {id:'residential',index:'01',title:'Rooftop solar',subtitle:'25 kWp · Munshiganj',details:'On-grid rooftop project covering feasibility, drawings, design, cost estimation, supply, installation, testing and commissioning.',image:'/media/solar-residential.webp',imageAlt:'Conceptual visualisation of rooftop solar; not the Munshiganj installation'},
-  {id:'commercial',index:'02',title:'Institutional',subtitle:'5,000 kWp · BMA study',details:'Rooftop solar feasibility study for Bangladesh Military Academy. The quoted capacity is for the study, not an installed system.',image:'/media/solar-commercial.webp',imageAlt:'Conceptual visualisation of institutional solar; not the BMA site'},
-  {id:'ground',index:'03',title:'Ground-mount',subtitle:'10 MWp & 2 MWp · Studies',details:'Feasibility studies for two land-based solar plants in Munshiganj. KEL does not present these studies as commissioned plants.',image:'/media/solar-ground-mount.webp',imageAlt:'Conceptual visualisation of ground-mounted solar; not a completed plant'},
+  {id:'residential',title:'Residential',subtitle:'Residential rooftop solar',details:'For homeowners, residential complexes and private housing. System design matched to the building, energy needs and site conditions.',image:'/media/solar-residential.webp',services:rooftopServices},
+  {id:'commercial',title:'Commercial & institutional',subtitle:'Commercial and institutional rooftop solar',details:'For offices, educational institutions, hotels, shopping centers and corporate facilities.',image:'/media/solar-commercial.webp',services:rooftopServices},
+  {id:'industrial',title:'Industrial',subtitle:'Industrial rooftop solar',details:'For factories, manufacturing industries and warehouses, with engineering suited to site and consumption requirements.',image:'/media/portfolio-commercial.webp',services:rooftopServices},
+  {id:'ground',title:'Ground-mounted',subtitle:'Ground-mounted solar',details:'For developers, government agencies, industrial organizations, landowners, utilities and institutional clients.',image:'/media/solar-ground-mount.webp',services:groundServices},
 ]
 
 export default function Solutions() {
@@ -17,8 +19,8 @@ export default function Solutions() {
     <section className="solutions-section" id="solutions" aria-labelledby="solutions-heading" ref={sectionRef}>
 
       <div className="solutions-intro" data-reveal>
-        <h2 id="solutions-heading">Engineering<br /><em>solar futures.</em></h2>
-        <p>From rooftop installations to institutional and ground-mounted feasibility studies, KEL's work spans project planning and execution.</p>
+        <h2 id="solutions-heading">Solar<br /><em>solutions.</em></h2>
+        <p>Engineering, equipment supply, installation and long-term support for rooftop and ground-mounted solar PV systems.</p>
       </div>
 
       <div className="solutions-workspace">
@@ -72,10 +74,13 @@ export default function Solutions() {
             })}
           </figcaption>
           <span className="visually-hidden" aria-live="polite" aria-atomic="true">
-            {selected.title} solar: {selected.subtitle} {selected.details}
+            {selected.subtitle}: {selected.details}
             Images are conceptual illustrations, not photographs of KEL project sites.
           </span>
         </figure>
+      </div>
+      <div className="solar-inclusions" key={selected.id} aria-live="polite">
+        <h3>Services included</h3><ul>{selected.services.map(service => <li key={service}>{service}</li>)}</ul>
       </div>
     </section>
   )

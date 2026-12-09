@@ -2,10 +2,10 @@ import { useEffect, useState } from 'react'
 
 const links = [
   { label: 'Home', href: '#home' },
-  { label: 'Approach', href: '#approach' },
   { label: 'About', href: '#about' },
   { label: 'Solutions', href: '#solutions' },
-  { label: 'Why solar', href: '#benefits' },
+  { label: 'Services', href: '#services' },
+  { label: 'Why KEL', href: '#benefits' },
   { label: 'Process', href: '#process' },
   { label: 'Projects', href: '#projects' },
 ]

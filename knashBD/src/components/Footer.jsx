@@ -5,12 +5,15 @@ const footerLinks = [
     ['Our approach', '#approach'],
     ['About Knash Engineers Limited', '#about'],
     ['Solar solutions', '#solutions'],
-    ['Why solar', '#benefits'],
+    ['Why choose KEL', '#benefits'],
+    ['Engineering services', '#services'],
+    ['Leadership & credentials', '#company'],
   ] },
   { title: 'Discover', links: [
     ['How we work', '#process'],
     ['Featured projects', '#projects'],
-    ['Project stories', '#stories'],
+    ['Project portfolio', '#experience'],
+    ['Clients & institutions', '#stories'],
     ['Get a consultation', '#contact'],
   ] },
 ]
@@ -41,8 +44,12 @@ export default function Footer() {
             <a href="mailto:knashepc@gmail.com">knashepc@gmail.com</a>
             <a href="mailto:knashbd@yahoo.com">knashbd@yahoo.com</a>
             <a href="tel:+880241063219">+88 02 41063219</a>
-            <span>Other office lines: +88 02 41063221 / 41063226</span>
+            <a href="tel:+880241063221">+88 02 41063221</a>
+            <a href="tel:+880241063226">+88 02 41063226</a>
             <span>Saturday–Thursday, 9:00 AM–5:00 PM</span>
+            <span>EPC · Importer · Supplier | Bangladesh</span>
+            <a href="https://maps.app.goo.gl/9Qy5r9MmriUkt2be8" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+            <div className="footer-socials"><a href="https://www.facebook.com/profile.php?id=61597144946352" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.linkedin.com/in/knash-engineers-limited-kel-09596343a" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
           </address>
         </div>
 

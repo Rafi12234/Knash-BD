@@ -117,7 +117,7 @@ export default function About() {
           <div className="about-cinematic__story" id="about-story">
             <h3 className="about-cinematic__enter" style={{ '--about-delay': '370ms' }}>From concept <em>to commissioning.</em></h3>
             <p className="about-cinematic__enter" style={{ '--about-delay': '465ms' }}>
-              Established in Dhaka in 1983, KEL provides construction-engineering services from conceptualisation to detailed planning, design and supervision. Its multidisciplinary team works in power, energy, civil and architectural engineering, informed by local regulations and site conditions.
+              Established in 1983, KEL is a Bangladesh-based EPC company specializing in power and energy, civil infrastructure and renewable energy. Our multidisciplinary team delivers integrated solutions from feasibility, planning and design to procurement, project management, construction supervision and implementation. Our expertise spans power generation, transmission and distribution, electrical and electromechanical engineering, and rooftop and ground-mounted solar PV.
             </p>
             <div className="about-cinematic__values about-cinematic__enter" style={{ '--about-delay': '560ms' }} aria-label="Our focus">
               {values.map(({ label, second, kind }) => (

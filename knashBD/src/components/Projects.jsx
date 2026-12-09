@@ -10,8 +10,8 @@ const projects = [
     short: 'Munshiganj',
     tab: '25 kWp',
     category: '25 kWp / ON-GRID ROOFTOP / COMPLETED',
-    headline: '25 kWp. Solar in service.',
-    description: 'Feasibility study, engineering drawings and design, cost estimation, supply, installation, testing and commissioning of a 25 kWp on-grid rooftop solar system in Munshiganj.',
+    headline: 'Kazi Garden',
+    description: '25 kWp grid-tied rooftop PV system at Kazi Garden, Munshiganj. January–March 2026 · CAPEX model.',
     scope: 'Installed and commissioned rooftop system',
     image: '/media/kel-munshiganj-25kwp-01.jpg',
     imagePosition: 'center center',
@@ -20,6 +20,11 @@ const projects = [
       { src: '/media/kel-munshiganj-25kwp-02.jpg', title: 'Panels in evening light', alt: 'Solar panels reflecting warm sunset light at the rooftop site.' },
       { src: '/media/kel-munshiganj-25kwp-03.jpg', title: 'Array and mounting structure', alt: 'Photovoltaic modules mounted above a blue metal roof, seen through tree branches.' },
       { src: '/media/kel-munshiganj-25kwp-04.jpg', title: 'Wider rooftop view', alt: 'Wider view of the solar array and its position above the building roof.' },
+      { src: '/media/kel-munshiganj-rooftop.webp', title: 'Kazi Garden rooftop installation', alt: 'Rooftop PV panels mounted above a brick building.' },
+      { src: '/media/kel-munshiganj-roof-view.webp', title: 'Installation overview', alt: 'A view of the blue-roofed building and solar panels.' },
+      { src: '/media/kel-munshiganj-array.webp', title: 'Solar module array', alt: 'Installed photovoltaic panels across the rooftop.' },
+      { src: '/media/kel-munshiganj-inverter.webp', title: 'Inverter installation', alt: 'Solar inverter and cabling mounted on a brick wall.' },
+      { src: '/media/kel-munshiganj-controls.webp', title: 'Electrical equipment', alt: 'Electrical equipment mounted within a protected installation area.' },
     ],
   },
   {
@@ -27,8 +32,8 @@ const projects = [
     short: 'Feni school',
     tab: '5 kWp',
     category: '5 kWp / ON-GRID ROOFTOP / COMPLETED',
-    headline: 'Solar for a school.',
-    description: '5 kWp on-grid rooftop solar system at Fulgazi Government Pilot High School, Feni. KEL’s documented scope covers feasibility, drawings and design, cost estimation, supply, installation, testing and commissioning.',
+    headline: 'Fulgazi Pilot High School',
+    description: '5 kWp grid-tied rooftop PV system at Fulgazi Government Pilot High School, Feni. 21–30 September 2026 · OPEX model.',
     scope: 'Installed and commissioned school rooftop system',
     image: '/media/kel-feni-5kwp-01.webp',
     imagePosition: 'center 35%',
@@ -169,7 +174,7 @@ export default function Projects() {
   return (
     <section id="projects" className="projects-section" aria-labelledby="projects-heading" ref={sectionRef}>
       <div className="projects-intro" data-reveal>
-        <h2 id="projects-heading">Engineering<br /><em>in practice.</em></h2>
+        <h2 id="projects-heading">Featured<br /><em>installations.</em></h2>
         <div className="projects-intro-aside">
           <span className="projects-intro-line" aria-hidden="true" />
           <p>Two commissioned solar installations, documented through original site photographs. Choose a project to explore its details and open the full photo collection.</p>

@@ -4,10 +4,10 @@ import useReveal from './useReveal'
 // Actual KEL capabilities, presented using previously generated conceptual visuals.
 // These images do not depict completed KEL projects.
 const steps = [
-  {number:'01',title:'Feasibility',description:'Site studies and feasibility assessment identify requirements, constraints and possible system configurations.',image:'/media/how-work-consultation.webp',alt:'Conceptual illustration of solar feasibility and consultation',icon:'conversation'},
-  {number:'02',title:'Design',description:'Drawings, engineering design, technical specifications and cost estimates guide planning before installation.',image:'/media/how-work-assessment.webp',alt:'Conceptual illustration of solar site planning and engineering design',icon:'survey'},
-  {number:'03',title:'Installation',description:'Where within the project contract, KEL supplies and installs solar equipment to the developed system plan.',image:'/media/how-work-installation.webp',alt:'Conceptual illustration of technicians installing a rooftop solar system',icon:'tools'},
-  {number:'04',title:'Commissioning',description:'Testing and commissioning complete the system work, as documented for rooftop systems in Munshiganj and Feni.',image:'/media/how-work-activation.webp',alt:'Conceptual illustration of electrical equipment commissioning',icon:'power'},
+  {number:'01',title:'Planning & assessment',description:'Understand site conditions and energy requirements.',tasks:['Site survey and data collection','Electricity consumption analysis','Rooftop structural assessment','Solar resource and shading study'],image:'/media/how-work-consultation.webp',alt:'Conceptual illustration of solar planning',icon:'conversation'},
+  {number:'02',title:'Feasibility & design',description:'Evaluate technical, economic and environmental feasibility before finalizing the design.',tasks:['Feasibility study','Financial and economic analysis','Environmental and social assessment','Grid interconnection and net metering assessment','Detailed engineering design'],image:'/media/how-work-assessment.webp',alt:'Conceptual illustration of engineering design',icon:'survey'},
+  {number:'03',title:'Execution',description:'Implement the agreed engineering and installation scope.',tasks:['Government approval','Supply of equipment','Installation and construction','Testing and commissioning','Net metering connection'],image:'/media/how-work-installation.webp',alt:'Conceptual illustration of solar installation',icon:'tools'},
+  {number:'04',title:'Operation & sustainability',description:'Support performance and long-term operation, as agreed in the project scope.',tasks:['Performance monitoring','Preventive maintenance','Annual performance audit','Long-term operation and maintenance (O&M)'],image:'/media/how-work-activation.webp',alt:'Conceptual illustration of electrical system operation',icon:'power'},
 ]
 
 function StageIcon({ type }) {
@@ -97,7 +97,7 @@ export default function Process() {
             ))}
           </div>
           <div className="kn-work__narrative" aria-live="polite" aria-atomic="true">
-            <p className="kn-work__narrative-copy" key={selected.number}>{selected.description}</p>
+            <div className="process-detail" key={selected.number}><h3>{selected.title}</h3><p>{selected.description}</p><ul>{selected.tasks.map(task => <li key={task}>{task}</li>)}</ul></div>
           </div>
         </div>
       </div>
